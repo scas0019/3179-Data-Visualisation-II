@@ -1,0 +1,108 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 320,
+  "background": "#000C3C",
+  "title": {
+    "text": "Where Does Chaos Strike?",
+    "subtitle": "AO 2026 · Combined upset rate across both draws by round",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {"url": "data/upset_rate_data.json"},
+  "transform": [{"filter": "datum.gender == 'Combined'"}],
+  "layer": [
+    {
+      "mark": {"type": "bar", "cornerRadiusTopLeft": 3, "cornerRadiusTopRight": 3},
+      "encoding": {
+        "x": {
+          "field": "round_label", "type": "ordinal",
+          "sort": ["R1","R2","R3","R4","QF","SF","Final"],
+          "axis": {
+            "title": null, "labelAngle": 0,
+            "labelColor": "#0091D2", "labelFontSize": 12,
+            "domainColor": "#1E2B86", "tickColor": "#1E2B86"
+          }
+        },
+        "y": {
+          "field": "upset_pct", "type": "quantitative",
+          "scale": {"domain": [0, 100]},
+          "axis": {
+            "title": "Upset rate (%)",
+            "titleColor": "#0091D2", "labelColor": "#0091D2",
+            "gridColor": "#1E2B86", "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86", "labelFontSize": 11, "titleFontSize": 12
+          }
+        },
+        "color": {
+          "field": "upset_pct", "type": "quantitative",
+          "scale": {
+            "type": "threshold",
+            "domain": [20, 35, 50],
+            "range": ["#0054A0", "#0091D2", "#00AADD", "#E1FF00"]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "round_label", "type": "ordinal", "title": "Round"},
+          {"field": "upsets", "type": "quantitative", "title": "Upsets"},
+          {"field": "total", "type": "quantitative", "title": "Matches"},
+          {"field": "upset_pct", "type": "quantitative", "title": "Upset rate (%)", "format": ".1f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "center", "baseline": "bottom", "dy": -6, "fontSize": 12, "fontWeight": "bold", "color": "#ffffff"},
+      "encoding": {
+        "x": {"field": "round_label", "type": "ordinal", "sort": ["R1","R2","R3","R4","QF","SF","Final"]},
+        "y": {"field": "upset_pct", "type": "quantitative", "scale": {"domain": [0, 100]}},
+        "text": {"field": "upset_pct", "type": "quantitative", "format": ".0f"}
+      }
+    },
+    {
+      "data": {"values": [{"round_label": "R1", "upset_pct": 38.3}]},
+      "mark": {"type": "text", "align": "center", "baseline": "bottom", "dy": -55, "fontSize": 9, "fontStyle": "italic", "color": "#ffffff", "lineBreak": "\n"},
+      "encoding": {
+        "x": {"field": "round_label", "type": "ordinal", "sort": ["R1","R2","R3","R4","QF","SF","Final"]},
+        "y": {"field": "upset_pct", "type": "quantitative", "scale": {"domain": [0, 100]}},
+        "text": {"value": "Opening chaos — 49 upsets\nfrom 128 first-round matches"}
+      }
+    },
+    {
+      "data": {"values": [{"round_label": "R4", "upset_pct": 12.5}]},
+      "mark": {"type": "text", "align": "center", "baseline": "bottom", "dy": -50, "fontSize": 9, "fontStyle": "italic", "color": "#E1FF00", "lineBreak": "\n"},
+      "encoding": {
+        "x": {"field": "round_label", "type": "ordinal", "sort": ["R1","R2","R3","R4","QF","SF","Final"]},
+        "y": {"field": "upset_pct", "type": "quantitative", "scale": {"domain": [0, 100]}},
+        "text": {"value": "Seeds lock down —\nlowest upset rate of the draw"}
+      }
+    },
+    {
+      "data": {"values": [{"round_label": "QF", "upset_pct": 37.5}]},
+      "mark": {"type": "text", "align": "center", "baseline": "bottom", "dy": -55, "fontSize": 9, "fontStyle": "italic", "color": "#ffffff", "lineBreak": "\n"},
+      "encoding": {
+        "x": {"field": "round_label", "type": "ordinal", "sort": ["R1","R2","R3","R4","QF","SF","Final"]},
+        "y": {"field": "upset_pct", "type": "quantitative", "scale": {"domain": [0, 100]}},
+        "text": {"value": "Chaos returns —\ndriven entirely by the women's draw"}
+      }
+    },
+    {
+      "data": {"values": [{"round_label": "Final", "upset_pct": 50.0}]},
+      "mark": {"type": "text", "align": "center", "baseline": "bottom", "dy": -55, "fontSize": 9, "fontStyle": "italic", "color": "#E1FF00", "lineBreak": "\n"},
+      "encoding": {
+        "x": {"field": "round_label", "type": "ordinal", "sort": ["R1","R2","R3","R4","QF","SF","Final"]},
+        "y": {"field": "upset_pct", "type": "quantitative", "scale": {"domain": [0, 100]}},
+        "text": {"value": "Rybakina stuns Sabalenka —\nlower seed wins the title"}
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "background": "#000C3C",
+    "axis": {"gridColor": "#1E2B86", "domainColor": "#1E2B86"}
+  }
+}

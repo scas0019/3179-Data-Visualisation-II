@@ -1,0 +1,358 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 380,
+  "background": "#0a1628",
+  "title": {
+    "text": "The Money Behind the Major",
+    "subtitle": "Total prize pool (bars) and winner's share as % of total (line) \u00b7 2016\u20132026",
+    "color": "#ffffff",
+    "subtitleColor": "#7ab3d4",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {
+    "url": "data/prize_money_data.json"
+  },
+  "resolve": {
+    "scale": {
+      "y": "independent"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusTopLeft": 3,
+        "cornerRadiusTopRight": 3,
+        "opacity": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal",
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelColor": "#7ab3d4",
+            "labelFontSize": 12,
+            "domainColor": "#1a3a5c",
+            "tickColor": "#1a3a5c"
+          }
+        },
+        "y": {
+          "field": "total",
+          "type": "quantitative",
+          "axis": {
+            "title": "Total prize pool (AUD millions)",
+            "titleColor": "#4a9ede",
+            "labelColor": "#7ab3d4",
+            "gridColor": "#1a3a5c",
+            "domainColor": "#1a3a5c",
+            "tickColor": "#1a3a5c",
+            "labelFontSize": 11,
+            "titleFontSize": 12
+          }
+        },
+        "color": {
+          "condition": {
+            "test": "datum.year == 2021 || datum.year == 2022",
+            "value": "#1a4a7c"
+          },
+          "value": "#1a6aad"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "total",
+            "type": "quantitative",
+            "title": "Total prize pool (AUD M)",
+            "format": ".1f"
+          },
+          {
+            "field": "winner",
+            "type": "quantitative",
+            "title": "Winner's prize (AUD M)",
+            "format": ".2f"
+          },
+          {
+            "field": "winner_pct",
+            "type": "quantitative",
+            "title": "Winner's share (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "interpolate": "monotone",
+        "strokeDash": [
+          6,
+          3
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "winner_pct",
+          "type": "quantitative",
+          "axis": {
+            "title": null,
+            "labelColor": "#f5d020",
+            "tickColor": "#f5d020",
+            "domainColor": "#1a3a5c",
+            "gridColor": "#1a3a5c",
+            "labelFontSize": 11,
+            "format": ".1f"
+          }
+        },
+        "color": {
+          "value": "#f5d020"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "winner_pct",
+            "type": "quantitative",
+            "title": "Winner's share (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "winner",
+            "type": "quantitative",
+            "title": "Winner's prize (AUD M)",
+            "format": ".2f"
+          },
+          {
+            "field": "total",
+            "type": "quantitative",
+            "title": "Total prize pool (AUD M)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 80,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "winner_pct",
+          "type": "quantitative",
+          "axis": null
+        },
+        "color": {
+          "value": "#f5d020"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "winner_pct",
+            "type": "quantitative",
+            "title": "Winner's share (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "winner",
+            "type": "quantitative",
+            "title": "Winner's prize (AUD M)",
+            "format": ".2f"
+          },
+          {
+            "field": "total",
+            "type": "quantitative",
+            "title": "Total prize pool (AUD M)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "bottom",
+        "dy": -10,
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#f5d020"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2016"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "winner_pct",
+          "type": "quantitative",
+          "axis": null
+        },
+        "text": {
+          "value": "7.2% of pool"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "top",
+        "dy": 10,
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#f5d020"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2026"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "winner_pct",
+          "type": "quantitative",
+          "axis": null
+        },
+        "text": {
+          "value": "3.7% of pool"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "bottom",
+        "dy": -8,
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#00d4ff"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2026"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "total",
+          "type": "quantitative",
+          "axis": null
+        },
+        "text": {
+          "value": "$111.5M record"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "top",
+        "dy": 4,
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#7ab3d4"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2021"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "value": 0
+        },
+        "text": {
+          "value": "COVID impact"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#f5d020",
+        "fontStyle": "italic",
+        "dx": 8
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2022"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "winner_pct",
+          "type": "quantitative",
+          "axis": null
+        },
+        "text": {
+          "value": "\u25bc Prize pools grew faster than winner payouts"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#0a1628",
+    "axis": {
+      "gridColor": "#1a3a5c",
+      "domainColor": "#1a3a5c"
+    }
+  }
+}

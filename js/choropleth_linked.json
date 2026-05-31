@@ -1,0 +1,335 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": "#000C3C",
+  "title": {
+    "text": "A World of Tennis Players",
+    "subtitle": "AO draw appearances per million people (2016\u20132026) \u00b7 Click any country to explore its history",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "vconcat": [
+    {
+      "width": 800,
+      "height": 400,
+      "projection": {
+        "type": "naturalEarth1"
+      },
+      "layer": [
+        {
+          "data": {
+            "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+            "format": {
+              "type": "topojson",
+              "feature": "countries"
+            }
+          },
+          "mark": {
+            "type": "geoshape",
+            "fill": "#1E2B86",
+            "stroke": "#000C3C",
+            "strokeWidth": 0.3
+          }
+        },
+        {
+          "data": {
+            "url": "data/choropleth_data_data.json"
+          },
+          "transform": [
+            {
+              "filter": "datum.id != null"
+            },
+            {
+              "lookup": "id",
+              "from": {
+                "data": {
+                  "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+                  "format": {
+                    "type": "topojson",
+                    "feature": "countries"
+                  }
+                },
+                "key": "id",
+                "fields": [
+                  "type",
+                  "properties",
+                  "geometry"
+                ]
+              }
+            }
+          ],
+          "params": [
+            {
+              "name": "cmap_select",
+              "select": {
+                "type": "point",
+                "fields": [
+                  "id"
+                ]
+              }
+            }
+          ],
+          "mark": {
+            "type": "geoshape",
+            "strokeWidth": 0.7
+          },
+          "encoding": {
+            "color": {
+              "field": "per_capita",
+              "type": "quantitative",
+              "title": "Per million people",
+              "scale": {
+                "type": "threshold",
+                "domain": [
+                  0.5,
+                  1.5,
+                  3,
+                  6,
+                  10
+                ],
+                "range": [
+                  "#1E2B86",
+                  "#0054A0",
+                  "#0091D2",
+                  "#00AADD",
+                  "#00CCEE",
+                  "#00E1FF"
+                ]
+              },
+              "legend": {
+                "orient": "none",
+                "legendX": 820,
+                "legendY": 80,
+                "titleColor": "#0091D2",
+                "labelColor": "#ffffff",
+                "titleFontSize": 10,
+                "labelFontSize": 9,
+                "fillColor": "#000C3C",
+                "strokeColor": "#1E2B86",
+                "padding": 6,
+                "cornerRadius": 4,
+                "symbolSize": 120,
+                "rowPadding": 2
+              }
+            },
+            "stroke": {
+              "condition": {
+                "param": "cmap_select",
+                "value": "#E1FF00"
+              },
+              "value": "#000C3C"
+            },
+            "strokeWidth": {
+              "condition": {
+                "param": "cmap_select",
+                "value": 1.0
+              },
+              "value": 0.2
+            },
+            "opacity": {
+              "condition": {
+                "param": "cmap_select",
+                "value": 1
+              },
+              "value": 0.6
+            },
+            "tooltip": [
+              {
+                "field": "name",
+                "type": "nominal",
+                "title": "Country"
+              },
+              {
+                "field": "total",
+                "type": "quantitative",
+                "title": "Total appearances"
+              },
+              {
+                "field": "per_capita",
+                "type": "quantitative",
+                "title": "Per million",
+                "format": ".2f"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "height": 300,
+      "layer": [
+        {
+          "data": {
+            "url": "data/country_by_year_data.json"
+          },
+          "transform": [
+            {
+              "filter": {
+                "param": "cmap_select",
+                "empty": false
+              }
+            }
+          ],
+          "layer": [
+            {
+              "mark": {
+                "type": "bar",
+                "cornerRadiusTopLeft": 3,
+                "cornerRadiusTopRight": 3
+              },
+              "encoding": {
+                "x": {
+                  "field": "year",
+                  "type": "ordinal",
+                  "axis": {
+                    "title": null,
+                    "labelAngle": 0,
+                    "labelColor": "#0091D2",
+                    "labelFontSize": 12,
+                    "domainColor": "#1E2B86",
+                    "tickColor": "#1E2B86"
+                  }
+                },
+                "y": {
+                  "field": "count",
+                  "type": "quantitative",
+                  "axis": {
+                    "title": "Players in draw",
+                    "titleColor": "#0091D2",
+                    "labelColor": "#0091D2",
+                    "gridColor": "#1E2B86",
+                    "domainColor": "#1E2B86",
+                    "tickColor": "#1E2B86",
+                    "labelFontSize": 11,
+                    "titleFontSize": 12
+                  }
+                },
+                "color": {
+                  "field": "count",
+                  "type": "quantitative",
+                  "scale": {
+                    "scheme": "blues",
+                    "domainMin": 0
+                  },
+                  "legend": null
+                },
+                "tooltip": [
+                  {
+                    "field": "name",
+                    "type": "nominal",
+                    "title": "Country"
+                  },
+                  {
+                    "field": "year",
+                    "type": "ordinal",
+                    "title": "Year"
+                  },
+                  {
+                    "field": "count",
+                    "type": "quantitative",
+                    "title": "Players"
+                  },
+                  {
+                    "field": "per_capita",
+                    "type": "quantitative",
+                    "title": "Per million",
+                    "format": ".2f"
+                  }
+                ],
+                "opacity": {
+                  "condition": {
+                    "param": "cmap_select",
+                    "value": 1
+                  },
+                  "value": 0
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "center",
+                "baseline": "bottom",
+                "dy": -4,
+                "fontSize": 11,
+                "fontWeight": "bold",
+                "color": "#E1FF00"
+              },
+              "encoding": {
+                "x": {
+                  "field": "year",
+                  "type": "ordinal"
+                },
+                "y": {
+                  "field": "count",
+                  "type": "quantitative"
+                },
+                "text": {
+                  "field": "count",
+                  "type": "quantitative"
+                },
+                "opacity": {
+                  "condition": {
+                    "param": "cmap_select",
+                    "value": 1
+                  },
+                  "value": 0
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "x": 5,
+                "y": 8,
+                "fontSize": 16,
+                "fontWeight": "bold",
+                "color": "#ffffff"
+              },
+              "transform": [
+                {
+                  "aggregate": [
+                    {
+                      "op": "min",
+                      "field": "name",
+                      "as": "country_name"
+                    }
+                  ],
+                  "groupby": []
+                }
+              ],
+              "encoding": {
+                "text": {
+                  "field": "country_name",
+                  "type": "nominal"
+                },
+                "opacity": {
+                  "condition": {
+                    "param": "cmap_select",
+                    "value": 1
+                  },
+                  "value": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#000C3C",
+    "concat": {
+      "spacing": 16
+    }
+  }
+}

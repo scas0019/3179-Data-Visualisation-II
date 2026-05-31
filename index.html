@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Australian Open — A Global Game</title>
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <p class="header-tag">Melbourne Park · January 2026</p>
+      <h1>Australian Open</h1>
+      <p class="header-sub">A Global Game · Open Era 1969–2026</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── SECTION 1: HISTORY ──────────────────────────── -->
+    <div class="section-label">Part 1 — History</div>
+
+    <div class="section-brief">
+      <p>The Australian Open is the first Grand Slam of every tennis year — and for decades it was also the least glamorous. Played on grass in a city most top players skipped entirely, it was considered a long-haul afterthought. That changed. Today it draws the world's best players to Melbourne Park each January, offering the largest prize pool in Grand Slam tennis and some of the most dramatic results the sport has seen. This section traces that transformation: from the milestones that defined the tournament's character, to the nations and players who have shaped its history, to the extraordinary growth in prize money that now makes winning Melbourne among the most lucrative achievements in sport.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>A Tournament Transformed</h2>
+        <p>The Australian Open has undergone more change than any other Grand Slam. It switched surfaces from grass to Rebound Ace in 1988, then to Plexicushion in 2008. It moved venues, battled player boycotts, and for a period in the 1980s was nearly abandoned altogether. The dots below capture the moments that made it what it is today — from Novak Djokovic's record 10th title to the controversies that put the tournament on the world stage for all the wrong reasons. Hover any dot to read the full story.</p>
+      </div>
+      <div id="chart-timeline"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Where Champions Come From</h2>
+        <p>Across the Open Era, Australian Open singles titles have been claimed by players from just 20 nations. The United States leads the all-time tally, driven largely by Serena Williams' seven Melbourne titles. But the modern era belongs to Europe — and to one man in particular. Serbia's Novak Djokovic has won the men's title ten times, more than any other player at any Grand Slam in history. Meanwhile the women's draw has been defined by remarkable depth, with champions from across Eastern Europe, Asia, and the Americas. Toggle between draws to explore how the geography of champions has shifted over six decades.</p>
+      </div>
+      <div id="chart-champions"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>The Money Behind the Major</h2>
+        <p>The Australian Open has grown into one of the richest sporting events on the planet. Total prize money has risen from AUD $36 million in 2016 to a record $111.5 million in 2026 — a 210% increase in a single decade. Yet the winner's share has not kept pace. As prize money has multiplied, tournament organisers have deliberately distributed a greater proportion to early-round losers, meaning a first-round exit in 2026 pays more than winning the title did in the early 2000s. The result is a more financially equitable sport — but one where reaching the final still separates the extraordinary from the very good.</p>
+      </div>
+      <div id="chart-prize"></div>
+      <p class="note">Source: perfect-tennis.com · Amounts in AUD millions.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>The Seedings That Shaped the Draw</h2>
+        <p>A player's seeding entering the Australian Open is a statement of where the tennis world believes they stand. Tracking the top five seeds from 2016 to 2026 tells the story of an era in transition. Djokovic dominated for most of this period — absent only when injury or controversy forced him out. Federer's gradual decline is visible in his seeding slipping year by year before he retired entirely. And then there is the new guard: Jannik Sinner arriving as the world number one in 2025, Carlos Alcaraz cementing his place among the favourites, and the women's draw cycling through champions at a pace that makes prediction almost impossible. Click any player in the legend to isolate their journey.</p>
+      </div>
+      <div id="chart-bump"></div>
+    </div>
+
+    <!-- ── SECTION 2: GEOGRAPHY ────────────────────────── -->
+    <div class="section-label">Part 2 — Geography</div>
+
+    <div class="section-brief">
+      <p>Tennis is a genuinely global sport, and nowhere is that more visible than at the Australian Open. Players travel further to reach Melbourne than any other Grand Slam — from every inhabited continent, from countries with populations in the billions and populations in the thousands. But participation is far from equal. Small European nations punch spectacularly above their weight. Asia's vast populations are barely represented. And Australia itself, despite home advantage, has struggled to translate local passion into lasting results. This section maps the geography of the game: who comes to Melbourne, how participation has shifted over a decade, and which countries produce the strongest players relative to their size.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>The World Comes to Melbourne</h2>
+        <p>Every January, players from across the globe converge on Melbourne Park. This flow map shows where they come from — each line represents a country's contingent of players travelling to Australia, with thicker lines indicating larger groups. Europe dominates the draw numerically, but what is striking is the sheer breadth of representation: players arrive from South America, Asia, Africa, and the Pacific. Use the year slider to watch how global participation has expanded since 2016, and how events like the COVID-19 pandemic disrupted the usual patterns of travel and competition.</p>
+      </div>
+      <div id="chart-flow"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Explore Any Country's Participation History</h2>
+        <p>This map shows Australian Open draw appearances per million people for every participating nation, averaged across 2016 to 2026. Darker blues indicate higher per-capita participation. The picture it reveals is striking: small Central European nations like the Czech Republic and Slovakia appear far brighter than populous giants like China or India. Click any country on the map to reveal its year-by-year player count in the chart below — and see whether its participation has been growing, declining, or holding steady over the past decade. Click again to deselect.</p>
+      </div>
+      <div id="chart-linked"></div>
+      <p class="note">Per-capita denominator: approximate 2024 national population (millions). Country codes: IOC/tennis federation codes.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Who Fills the 2026 Draw?</h2>
+        <p>This bubble chart shows every country represented in the 2026 Australian Open draw. The horizontal axis measures players per million people — a proxy for how deeply tennis is embedded in a nation's culture. The vertical axis shows average world ranking, where lower means stronger. The ideal position is bottom-right: many elite players relative to population. Countries like the Czech Republic and Serbia sit there comfortably. The United States and Spain field large absolute numbers but their per-capita figures are modest given their populations. And China, the world's most populous nation, sits almost invisible near the left edge — a reminder of how much room the sport still has to grow in Asia. Click any region in the legend to highlight it.</p>
+      </div>
+      <div id="chart-bubble"></div>
+    </div>
+
+    <!-- ── SECTION 3: DOMINANCE ───────────────────────── -->
+    <div class="section-label">Part 3 — Dominance</div>
+
+    <div class="section-brief">
+      <p>Not all players are equal when they arrive at Melbourne Park. The seeding system exists precisely to reward consistency — to ensure the best players do not meet until the later rounds. But tennis has a way of humbling favourites. Some seeds charge through the draw exactly as expected. Others collapse early, undone by injury, form, or opponents who simply refused to read the script. The 2026 Australian Open delivered both kinds of stories in abundance. This section examines how the seeds performed — who exceeded expectations, who fell short, and what the patterns of dominance and vulnerability reveal about the state of the game.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>How Far Did the Seeds Go?</h2>
+        <p>Each spoke represents one of the top 16 seeds. Spoke length shows how far they progressed — a long, bright spoke means they went deep; a short, dark spoke signals an early exit. The winner's spoke glows white. Toggle between the men's and women's draws to compare how the fields played out. Underperformers are annotated in red — their short spokes tell the story of a tournament that did not go to plan.</p>
+      </div>
+      <div id="chart-radial"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Did the Seeds Deliver?</h2>
+        <p>Seedings create expectations — and this chart measures how well each player met them. Lime green marks players who went further than their seeding predicted; red marks those who fell short. Circles represent men, squares represent women. The standout performers — Rybakina winning as fifth seed, Learner Tien reaching the quarterfinal as seed 25 — are annotated. Use the dropdown to filter by draw, and click the legend to highlight a performance category.</p>
+      </div>
+      <div id="chart-seeds"></div>
+    </div>
+
+    <!-- ── SECTION 4: CHAOS ───────────────────────────── -->
+    <div class="section-label">Part 4 — Chaos &amp; Upsets</div>
+
+    <div class="section-brief">
+      <p>If dominance defines the later rounds of a Grand Slam, chaos defines the earlier ones. Lower-ranked players arrive at Melbourne having prepared specifically for this moment — and sometimes they deliver results that rewrite what anyone thought was possible. The 2026 Australian Open produced some of the most dramatic upsets in recent memory. A player ranked 1,057th in the world won a match. The women's quarterfinals were turned upside down entirely. And Maddison Inglis became the only player to beat two seeded opponents at the same tournament. This section maps where the chaos struck — round by round, draw by draw — and celebrates the players who made the impossible happen.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Where Does Chaos Strike?</h2>
+        <p>This chart measures the upset rate — the percentage of matches in each round won by the lower-ranked player. The pattern across both draws combined reveals a tournament that starts chaotically, settles in the middle rounds as the field thins, then explodes again at the business end. The fourth round stands out as the calmest: experienced seeds navigating a dangerous moment in the draw. Toggle to the Men vs Women view to see how dramatically the two draws diverged — particularly in the quarterfinals, where the women's draw produced chaos and the men's produced none at all.</p>
+      </div>
+      <div class="toggle-row">
+        <button class="active" onclick="showUpsetChart('combined', this)">Combined</button>
+        <button onclick="showUpsetChart('split', this)">Men vs Women</button>
+      </div>
+      <div id="chart-upsets"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>The Biggest Shocks of AO 2026</h2>
+        <p>Ranked by the gap between winner and loser's world ranking, these are the ten most improbable results of the 2026 Australian Open. Karolina Pliskova — ranked 1,057th in the world — defeating world number 59 Janice Tjen stands as one of the most statistically remarkable results in Grand Slam history. The Australian Maddison Inglis appears twice, the only player in the top ten to do so. Hover any bar for the full match details including score, round, and the exact ranking gap.</p>
+      </div>
+      <div id="chart-upsets-big"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Which Nations Went Deepest?</h2>
+        <p>This heatmap shows match wins per country per round at the 2026 Australian Open. Countries are sorted by total match wins, with the USA leading overall thanks to the depth of its player pool. The colour intensity reveals which nations accumulated wins across multiple rounds rather than exiting early. Russia's consistency stands out — all eight Russian players won their first two matches. Australia's pattern tells a different story: eleven first-round wins that collapsed to just two in round two, a familiar tale for the host nation.</p>
+      </div>
+      <div id="chart-heatmap"></div>
+    </div>
+
+    <div class="data-sources">
+      <h3>Data Sources</h3>
+      <ul>
+        <li><span class="source-label">ATP/WTA Match Data</span> — <a href="https://github.com/JeffSackmann/tennis_atp" target="_blank">github.com/JeffSackmann/tennis_atp</a> · <a href="https://github.com/JeffSackmann/tennis_wta" target="_blank">github.com/JeffSackmann/tennis_wta</a></li>
+        <li><span class="source-label">Prize Money</span> — <a href="https://www.perfect-tennis.com/prize-money/australian-open/" target="_blank">perfect-tennis.com</a></li>
+        <li><span class="source-label">Population Estimates</span> — <a href="https://population.un.org/wpp/" target="_blank">UN World Population Prospects</a></li>
+        <li><span class="source-label">AO Champions &amp; Historical Seedings</span> — <a href="https://en.wikipedia.org/wiki/Australian_Open" target="_blank">Wikipedia — Australian Open</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>Visualisation by [Your Name] · FIT2179 Data Visualisation · Monash University · 2026</p>
+    </footer>
+
+  </main>
+
+  <script>
+    const OPTS = {
+      actions: { export: true, source: false, compiled: false, editor: false },
+      renderer: 'svg'
+    };
+
+    vegaEmbed('#chart-timeline',   'js/timeline.json',            OPTS);
+    vegaEmbed('#chart-champions',  'js/champions_map.json',       OPTS);
+    vegaEmbed('#chart-prize',      'js/prize_money.json',         OPTS);
+    vegaEmbed('#chart-bump',       'js/bump_chart.json',          OPTS);
+    vegaEmbed('#chart-flow',       'js/flow_map.json',            OPTS);
+    vegaEmbed('#chart-linked',     'js/choropleth_linked.json',   OPTS);
+    vegaEmbed('#chart-bubble',     'js/bubble_2026.json',         OPTS);
+    vegaEmbed('#chart-radial',     'js/radial_seeds.json',        OPTS);
+    vegaEmbed('#chart-seeds',      'js/seed_vs_round.json',       OPTS);
+    vegaEmbed('#chart-upsets-big', 'js/biggest_upsets.json',      OPTS);
+    vegaEmbed('#chart-heatmap',    'js/wins_heatmap.json',        OPTS);
+
+    let upsetView = null;
+
+    async function showUpsetChart(type, btn) {
+      document.querySelectorAll('.toggle-row button')
+        .forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (upsetView) upsetView.finalize();
+      const spec = type === 'combined'
+        ? 'js/upset_rate_combined.json'
+        : 'js/upset_rate.json';
+      const result = await vegaEmbed('#chart-upsets', spec, OPTS);
+      upsetView = result.view;
+    }
+
+    showUpsetChart('combined', document.querySelector('.toggle-row button'));
+  </script>
+
+</body>
+</html>

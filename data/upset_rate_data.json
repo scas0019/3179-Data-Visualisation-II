@@ -1,0 +1,191 @@
+[
+  {
+    "round_label": "R1",
+    "round_num": 1,
+    "gender": "Women",
+    "total": 64,
+    "upsets": 23,
+    "upset_pct": 35.9,
+    "display_order": 1
+  },
+  {
+    "round_label": "R1",
+    "round_num": 1,
+    "gender": "Men",
+    "total": 64,
+    "upsets": 26,
+    "upset_pct": 40.6,
+    "display_order": 1
+  },
+  {
+    "round_label": "R2",
+    "round_num": 2,
+    "gender": "Women",
+    "total": 32,
+    "upsets": 10,
+    "upset_pct": 31.2,
+    "display_order": 2
+  },
+  {
+    "round_label": "R2",
+    "round_num": 2,
+    "gender": "Men",
+    "total": 32,
+    "upsets": 2,
+    "upset_pct": 6.2,
+    "display_order": 2
+  },
+  {
+    "round_label": "R3",
+    "round_num": 3,
+    "gender": "Women",
+    "total": 16,
+    "upsets": 4,
+    "upset_pct": 25.0,
+    "display_order": 3
+  },
+  {
+    "round_label": "R3",
+    "round_num": 3,
+    "gender": "Men",
+    "total": 16,
+    "upsets": 3,
+    "upset_pct": 18.8,
+    "display_order": 3
+  },
+  {
+    "round_label": "R4",
+    "round_num": 4,
+    "gender": "Women",
+    "total": 8,
+    "upsets": 1,
+    "upset_pct": 12.5,
+    "display_order": 4
+  },
+  {
+    "round_label": "R4",
+    "round_num": 4,
+    "gender": "Men",
+    "total": 8,
+    "upsets": 1,
+    "upset_pct": 12.5,
+    "display_order": 4
+  },
+  {
+    "round_label": "QF",
+    "round_num": 5,
+    "gender": "Women",
+    "total": 4,
+    "upsets": 3,
+    "upset_pct": 75.0,
+    "display_order": 5
+  },
+  {
+    "round_label": "QF",
+    "round_num": 5,
+    "gender": "Men",
+    "total": 4,
+    "upsets": 0,
+    "upset_pct": 0.0,
+    "display_order": 5
+  },
+  {
+    "round_label": "SF",
+    "round_num": 6,
+    "gender": "Men",
+    "total": 2,
+    "upsets": 1,
+    "upset_pct": 50.0,
+    "display_order": 6
+  },
+  {
+    "round_label": "SF",
+    "round_num": 6,
+    "gender": "Women",
+    "total": 2,
+    "upsets": 0,
+    "upset_pct": 0.0,
+    "display_order": 6
+  },
+  {
+    "round_label": "Final",
+    "round_num": 7,
+    "gender": "Women",
+    "total": 1,
+    "upsets": 1,
+    "upset_pct": 100.0,
+    "display_order": 7
+  },
+  {
+    "round_label": "Final",
+    "round_num": 7,
+    "gender": "Men",
+    "total": 1,
+    "upsets": 0,
+    "upset_pct": 0.0,
+    "display_order": 7
+  },
+  {
+    "round_label": "Final",
+    "round_num": 7,
+    "total": 2,
+    "upsets": 1,
+    "upset_pct": 50.0,
+    "gender": "Combined",
+    "display_order": 7
+  },
+  {
+    "round_label": "QF",
+    "round_num": 5,
+    "total": 8,
+    "upsets": 3,
+    "upset_pct": 37.5,
+    "gender": "Combined",
+    "display_order": 5
+  },
+  {
+    "round_label": "R1",
+    "round_num": 1,
+    "total": 128,
+    "upsets": 49,
+    "upset_pct": 38.3,
+    "gender": "Combined",
+    "display_order": 1
+  },
+  {
+    "round_label": "R2",
+    "round_num": 2,
+    "total": 64,
+    "upsets": 12,
+    "upset_pct": 18.8,
+    "gender": "Combined",
+    "display_order": 2
+  },
+  {
+    "round_label": "R3",
+    "round_num": 3,
+    "total": 32,
+    "upsets": 7,
+    "upset_pct": 21.9,
+    "gender": "Combined",
+    "display_order": 3
+  },
+  {
+    "round_label": "R4",
+    "round_num": 4,
+    "total": 16,
+    "upsets": 2,
+    "upset_pct": 12.5,
+    "gender": "Combined",
+    "display_order": 4
+  },
+  {
+    "round_label": "SF",
+    "round_num": 6,
+    "total": 4,
+    "upsets": 1,
+    "upset_pct": 25.0,
+    "gender": "Combined",
+    "display_order": 6
+  }
+]

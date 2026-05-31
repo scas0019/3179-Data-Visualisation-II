@@ -1,0 +1,110 @@
+[
+  {
+    "year": 1969,
+    "category": "History",
+    "event": "Open Era begins",
+    "detail": "AO opens to professional players for the first time",
+    "label_y": 40,
+    "tick_y1": 60,
+    "tick_y2": 145
+  },
+  {
+    "year": 1969,
+    "category": "Champion",
+    "event": "Rod Laver wins Grand Slam",
+    "detail": "Rod Laver completes the calendar Grand Slam, winning all four majors in 1969",
+    "label_y": 280,
+    "tick_y1": 260,
+    "tick_y2": 175
+  },
+  {
+    "year": 1976,
+    "category": "Champion",
+    "event": "Edmondson shocks the world",
+    "detail": "Mark Edmondson wins as world No.212 \u2014 one of tennis's greatest upsets",
+    "label_y": 100,
+    "tick_y1": 120,
+    "tick_y2": 145
+  },
+  {
+    "year": 1988,
+    "category": "Venue",
+    "event": "Melbourne Park opens",
+    "detail": "Tournament moves to its current home at Melbourne Park",
+    "label_y": 220,
+    "tick_y1": 200,
+    "tick_y2": 175
+  },
+  {
+    "year": 1996,
+    "category": "Venue",
+    "event": "Retractable roof added",
+    "detail": "Rod Laver Arena becomes first Grand Slam with a retractable roof",
+    "label_y": 40,
+    "tick_y1": 60,
+    "tick_y2": 145
+  },
+  {
+    "year": 2000,
+    "category": "History",
+    "event": "Night sessions introduced",
+    "detail": "AO becomes first Grand Slam to introduce regular night sessions",
+    "label_y": 280,
+    "tick_y1": 260,
+    "tick_y2": 175
+  },
+  {
+    "year": 2008,
+    "category": "Champion",
+    "event": "Djokovic wins first AO",
+    "detail": "Novak Djokovic begins his record-breaking AO dominance",
+    "label_y": 100,
+    "tick_y1": 120,
+    "tick_y2": 145
+  },
+  {
+    "year": 2017,
+    "category": "Champion",
+    "event": "Federer's fairytale return",
+    "detail": "Roger Federer wins after 5-year Slam drought at age 35",
+    "label_y": 60,
+    "tick_y1": 80,
+    "tick_y2": 145
+  },
+  {
+    "year": 2019,
+    "category": "Champion",
+    "event": "Osaka becomes world No.1",
+    "detail": "Naomi Osaka wins and becomes first Asian player ranked No.1",
+    "label_y": 40,
+    "tick_y1": 60,
+    "tick_y2": 145
+  },
+  {
+    "year": 2021,
+    "category": "History",
+    "event": "COVID bubble tournament",
+    "detail": "Players quarantine for 14 days in hotel bubbles before competing",
+    "label_y": 280,
+    "tick_y1": 260,
+    "tick_y2": 175
+  },
+  {
+    "year": 2022,
+    "category": "Champion",
+    "event": "Barty retires after winning",
+    "detail": "Ash Barty wins on home soil then retires weeks later aged 25",
+    "label_y": 100,
+    "tick_y1": 120,
+    "tick_y2": 145
+  },
+  {
+    "year": 2024,
+    "category": "Champion",
+    "event": "Sinner era begins",
+    "detail": "Jannik Sinner wins first Grand Slam title, beginning new era",
+    "label_y": 220,
+    "tick_y1": 200,
+    "tick_y2": 175
+  }
+]

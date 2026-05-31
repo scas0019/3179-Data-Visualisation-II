@@ -1,0 +1,223 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 500,
+  "height": 500,
+  "background": "#000C3C",
+  "title": {
+    "text": "How Far Did the Seeds Go?",
+    "subtitle": "AO 2026 \u00b7 Each spoke = one seed \u00b7 Spoke length = round reached",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "params": [
+    {
+      "name": "draw_toggle",
+      "value": "Men",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Men",
+          "Women"
+        ],
+        "labels": [
+          "Men's draw",
+          "Women's draw"
+        ],
+        "name": "Draw: "
+      }
+    }
+  ],
+  "data": {
+    "url": "data/radial_seeds_data.json"
+  },
+  "transform": [
+    {
+      "filter": "datum.gender == draw_toggle"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "x1",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -300,
+          300
+        ]
+      },
+      "axis": null
+    },
+    "y": {
+      "field": "y1",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -300,
+          300
+        ]
+      },
+      "axis": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 12,
+        "strokeCap": "round"
+      },
+      "encoding": {
+        "x2": {
+          "field": "x2",
+          "type": "quantitative"
+        },
+        "y2": {
+          "field": "y2",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "last_round_num",
+          "type": "ordinal",
+          "scale": {
+            "domain": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "range": [
+              "#1E2B86",
+              "#3D4FA0",
+              "#6070B8",
+              "#8898CC",
+              "#B0BCE0",
+              "#D8DFF0",
+              "#F0F4FF",
+              "#ffffff"
+            ]
+          },
+          "legend": {
+            "orient": "right",
+            "title": "Round reached",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 10,
+            "labelFontSize": 9,
+            "fillColor": "#000C3C",
+            "padding": 6,
+            "cornerRadius": 4,
+            "labelExpr": "{'1':'R1','2':'R2','3':'R3','4':'R4','5':'QF','6':'SF','7':'Final','8':'Winner'}[datum.value]"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "player",
+            "type": "nominal",
+            "title": "Player"
+          },
+          {
+            "field": "seed",
+            "type": "quantitative",
+            "title": "Seed"
+          },
+          {
+            "field": "last_round",
+            "type": "nominal",
+            "title": "Round reached"
+          },
+          {
+            "field": "gender",
+            "type": "nominal",
+            "title": "Draw"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "fontSize": 9,
+        "fontWeight": "bold",
+        "color": "#0091D2"
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "seed",
+          "type": "quantitative"
+        }
+      }
+    },
+
+    {
+      "data": {
+        "values": [
+          { "draw": "Men",   "x1": 50,   "y1": 75,   "x2": 97,   "y2": 148,  "label": "Auger-Aliassime (7)\nOut R1 — biggest shock",   "align": "left"  },
+          { "draw": "Men",   "x1": -95,  "y1": -63,  "x2": -183, "y2": -122, "label": "Rublev · DFK\nKhachanov — all R3",            "align": "right" },
+          { "draw": "Women", "x1": 89,   "y1": -133, "x2": 155,  "y2": -212, "label": "Swiatek (2) — QF\nDefending finalist exits early", "align": "left" },
+          { "draw": "Women", "x1": -45,  "y1": -67,  "x2": -97,  "y2": -148, "label": "Navarro (15)\nOut R1",                         "align": "right" },
+          { "draw": "Women", "x1": -67,  "y1": 44,   "x2": -145, "y2": 97,   "label": "Alexandrova (11)\nOut R1",                     "align": "right" }
+        ]
+      },
+      "transform": [
+        { "filter": "datum.draw == draw_toggle" }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#FF9999",
+            "strokeWidth": 0.8,
+            "strokeDash": [3, 2],
+            "opacity": 0.7
+          },
+          "encoding": {
+            "x":  { "field": "x1", "type": "quantitative" },
+            "y":  { "field": "y1", "type": "quantitative" },
+            "x2": { "field": "x2" },
+            "y2": { "field": "y2" }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "baseline": "middle",
+            "fontSize": 9,
+            "color": "#FF9999",
+            "lineBreak": "\n"
+          },
+          "encoding": {
+            "x":    { "field": "x2",    "type": "quantitative" },
+            "y":    { "field": "y2",    "type": "quantitative" },
+            "text": { "field": "label", "type": "nominal" },
+            "align": { "field": "align", "type": "nominal" }
+          }
+        }
+      ]
+    }
+
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#000C3C"
+  }
+}

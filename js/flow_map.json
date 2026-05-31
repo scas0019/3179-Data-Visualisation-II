@@ -1,0 +1,226 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 460,
+  "background": "#000C3C",
+  "title": {
+    "text": "The World Comes to Melbourne",
+    "subtitle": "Lines show player flows toward Australia \u00b7 Thickness = number of players \u00b7 Use slider to change year",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "params": [
+    {
+      "name": "year_select",
+      "value": 2026,
+      "bind": {
+        "input": "range",
+        "min": 2016,
+        "max": 2026,
+        "step": 1,
+        "name": "Year: "
+      }
+    }
+  ],
+  "projection": {
+    "type": "naturalEarth1",
+    "rotate": [
+      -133,
+      0,
+      0
+    ]
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+        "format": {
+          "type": "topojson",
+          "feature": "countries"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#1E2B86",
+        "stroke": "#000C3C",
+        "strokeWidth": 0.3
+      }
+    },
+    {
+      "data": {
+        "url": "data/flow_map_data.json"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == year_select"
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#00E1FF",
+        "opacity": 0.55
+      },
+      "encoding": {
+        "longitude": {
+          "field": "src_lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "src_lat",
+          "type": "quantitative"
+        },
+        "longitude2": {
+          "field": "dst_lon"
+        },
+        "latitude2": {
+          "field": "dst_lat"
+        },
+        "strokeWidth": {
+          "field": "count",
+          "type": "quantitative",
+          "scale": {
+            "range": [
+              0.5,
+              10
+            ],
+            "type": "sqrt"
+          },
+          "legend": {
+            "title": "Players",
+            "orient": "bottom-left",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 10,
+            "labelFontSize": 9,
+            "fillColor": "#000C3C",
+            "padding": 6,
+            "cornerRadius": 4
+          }
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "count",
+            "type": "quantitative",
+            "title": "Players"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "lon": -40.0,
+            "lat": 55.0,
+            "label": "Europe dominates\nparticipation numbers"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#00E1FF",
+        "lineBreak": "\n"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "lon": 144.9631,
+            "lat": -37.8136,
+            "label": "Melbourne"
+          }
+        ]
+      },
+      "mark": {
+        "type": "point",
+        "shape": "circle",
+        "size": 200,
+        "color": "#E1FF00",
+        "opacity": 1,
+        "filled": true
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "lon": 144.9631,
+            "lat": -37.8136,
+            "label": "Melbourne"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "dy": -4,
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#E1FF00"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#000C3C"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 500,
+  "background": "#000C3C",
+  "title": {
+    "text": "Which Nations Went Deepest?",
+    "subtitle": "AO 2026 \u00b7 Match wins per country per round \u00b7 Darker = more wins",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {
+    "url": "data/wins_heatmap_data.json"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "round_label",
+          "type": "ordinal",
+          "sort": {
+            "field": "round_num",
+            "order": "ascending"
+          },
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelColor": "#0091D2",
+            "labelFontSize": 12,
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86"
+          }
+        },
+        "y": {
+          "field": "name",
+          "type": "nominal",
+          "sort": [
+            "USA",
+            "Czech Rep.",
+            "Russia",
+            "Australia",
+            "Italy",
+            "Kazakhstan",
+            "Spain",
+            "Poland",
+            "Argentina",
+            "Serbia",
+            "France",
+            "Germany",
+            "Belarus",
+            "China",
+            "Ukraine",
+            "Canada",
+            "Hungary",
+            "Great Britain",
+            "Belgium",
+            "Croatia",
+            "Japan",
+            "Norway",
+            "Romania",
+            "Portugal",
+            "Switzerland"
+          ],
+          "axis": {
+            "title": null,
+            "labelColor": "#ffffff",
+            "labelFontSize": 11,
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86"
+          }
+        },
+        "color": {
+          "field": "wins",
+          "type": "quantitative",
+          "title": "Wins",
+          "scale": {
+            "type": "threshold",
+            "domain": [
+              1,
+              3,
+              6,
+              10,
+              15
+            ],
+            "range": [
+              "#000C3C",
+              "#0054A0",
+              "#0091D2",
+              "#00AADD",
+              "#00E1FF",
+              "#E1FF00"
+            ]
+          },
+          "legend": {
+            "orient": "bottom-right",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 10,
+            "labelFontSize": 9,
+            "fillColor": "#000C3C",
+            "padding": 6,
+            "cornerRadius": 4
+          }
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "round_label",
+            "type": "nominal",
+            "title": "Round"
+          },
+          {
+            "field": "wins",
+            "type": "quantitative",
+            "title": "Wins"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "fontSize": 10,
+        "fontWeight": "bold"
+      },
+      "transform": [
+        {
+          "filter": "datum.wins > 0"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "round_label",
+          "type": "ordinal",
+          "sort": {
+            "field": "round_num",
+            "order": "ascending"
+          }
+        },
+        "y": {
+          "field": "name",
+          "type": "nominal",
+          "sort": [
+            "USA",
+            "Czech Rep.",
+            "Russia",
+            "Australia",
+            "Italy",
+            "Kazakhstan",
+            "Spain",
+            "Poland",
+            "Argentina",
+            "Serbia",
+            "France",
+            "Germany",
+            "Belarus",
+            "China",
+            "Ukraine",
+            "Canada",
+            "Hungary",
+            "Great Britain",
+            "Belgium",
+            "Croatia",
+            "Japan",
+            "Norway",
+            "Romania",
+            "Portugal",
+            "Switzerland"
+          ]
+        },
+        "text": {
+          "field": "wins",
+          "type": "quantitative"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.wins >= 10",
+            "value": "#000C3C"
+          },
+          "value": "#ffffff"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#000C3C",
+    "axis": {
+      "gridColor": "#1E2B86",
+      "domainColor": "#1E2B86"
+    }
+  }
+}

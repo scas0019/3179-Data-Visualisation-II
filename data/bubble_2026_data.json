@@ -1,0 +1,362 @@
+[
+  {
+    "ioc": "USA",
+    "name": "USA",
+    "continent": "North America",
+    "avg_rank": 107.1,
+    "total": 40,
+    "per_capita": 0.119
+  },
+  {
+    "ioc": "AUS",
+    "name": "Australia",
+    "continent": "Oceania",
+    "avg_rank": 116.0,
+    "total": 21,
+    "per_capita": 0.808
+  },
+  {
+    "ioc": "FRA",
+    "name": "France",
+    "continent": "Europe",
+    "avg_rank": 82.1,
+    "total": 18,
+    "per_capita": 0.265
+  },
+  {
+    "ioc": "CZE",
+    "name": "Czech Rep.",
+    "continent": "Europe",
+    "avg_rank": 126.7,
+    "total": 16,
+    "per_capita": 1.481
+  },
+  {
+    "ioc": "RUS",
+    "name": "Russia",
+    "continent": "Europe",
+    "avg_rank": 39.1,
+    "total": 13,
+    "per_capita": 0.09
+  },
+  {
+    "ioc": "ESP",
+    "name": "Spain",
+    "continent": "Europe",
+    "avg_rank": 71.8,
+    "total": 12,
+    "per_capita": 0.255
+  },
+  {
+    "ioc": "ITA",
+    "name": "Italy",
+    "continent": "Europe",
+    "avg_rank": 49.8,
+    "total": 11,
+    "per_capita": 0.183
+  },
+  {
+    "ioc": "ARG",
+    "name": "Argentina",
+    "continent": "South America",
+    "avg_rank": 62.6,
+    "total": 9,
+    "per_capita": 0.196
+  },
+  {
+    "ioc": "CHN",
+    "name": "China",
+    "continent": "Asia",
+    "avg_rank": 240.9,
+    "total": 8,
+    "per_capita": 0.006
+  },
+  {
+    "ioc": "GER",
+    "name": "Germany",
+    "continent": "Europe",
+    "avg_rank": 55.8,
+    "total": 8,
+    "per_capita": 0.095
+  },
+  {
+    "ioc": "CAN",
+    "name": "Canada",
+    "continent": "North America",
+    "avg_rank": 54.7,
+    "total": 7,
+    "per_capita": 0.184
+  },
+  {
+    "ioc": "GBR",
+    "name": "Great Britain",
+    "continent": "Europe",
+    "avg_rank": 81.3,
+    "total": 7,
+    "per_capita": 0.103
+  },
+  {
+    "ioc": "UKR",
+    "name": "Ukraine",
+    "continent": "Europe",
+    "avg_rank": 73.5,
+    "total": 6,
+    "per_capita": 0.136
+  },
+  {
+    "ioc": "CRO",
+    "name": "Croatia",
+    "continent": "Europe",
+    "avg_rank": 83.0,
+    "total": 5,
+    "per_capita": 1.25
+  },
+  {
+    "ioc": "HUN",
+    "name": "Hungary",
+    "continent": "Europe",
+    "avg_rank": 71.2,
+    "total": 5,
+    "per_capita": 0.5
+  },
+  {
+    "ioc": "JPN",
+    "name": "Japan",
+    "continent": "Asia",
+    "avg_rank": 112.0,
+    "total": 5,
+    "per_capita": 0.04
+  },
+  {
+    "ioc": "KAZ",
+    "name": "Kazakhstan",
+    "continent": "Asia",
+    "avg_rank": 99.2,
+    "total": 5,
+    "per_capita": 0.263
+  },
+  {
+    "ioc": "POL",
+    "name": "Poland",
+    "continent": "Europe",
+    "avg_rank": 44.6,
+    "total": 5,
+    "per_capita": 0.132
+  },
+  {
+    "ioc": "SRB",
+    "name": "Serbia",
+    "continent": "Europe",
+    "avg_rank": 63.0,
+    "total": 5,
+    "per_capita": 0.714
+  },
+  {
+    "ioc": "BEL",
+    "name": "Belgium",
+    "continent": "Europe",
+    "avg_rank": 58.0,
+    "total": 4,
+    "per_capita": 0.345
+  },
+  {
+    "ioc": "NED",
+    "name": "Netherlands",
+    "continent": "Europe",
+    "avg_rank": 67.8,
+    "total": 4,
+    "per_capita": 0.225
+  },
+  {
+    "ioc": "SUI",
+    "name": "Switzerland",
+    "continent": "Europe",
+    "avg_rank": 79.8,
+    "total": 4,
+    "per_capita": 0.46
+  },
+  {
+    "ioc": "ROU",
+    "name": "Romania",
+    "continent": "Europe",
+    "avg_rank": 51.7,
+    "total": 3,
+    "per_capita": 0.158
+  },
+  {
+    "ioc": "AUT",
+    "name": "Austria",
+    "continent": "Europe",
+    "avg_rank": 89.5,
+    "total": 2,
+    "per_capita": 0.222
+  },
+  {
+    "ioc": "BLR",
+    "name": "Belarus",
+    "continent": "Europe",
+    "avg_rank": 52.5,
+    "total": 2,
+    "per_capita": 0.213
+  },
+  {
+    "ioc": "BRA",
+    "name": "Brazil",
+    "continent": "South America",
+    "avg_rank": 46.5,
+    "total": 2,
+    "per_capita": 0.009
+  },
+  {
+    "ioc": "CHI",
+    "name": "Chile",
+    "continent": "South America",
+    "avg_rank": 80.5,
+    "total": 2,
+    "per_capita": 0.105
+  },
+  {
+    "ioc": "COL",
+    "name": "Colombia",
+    "continent": "South America",
+    "avg_rank": 67.5,
+    "total": 2,
+    "per_capita": 0.038
+  },
+  {
+    "ioc": "GRE",
+    "name": "Greece",
+    "continent": "Europe",
+    "avg_rank": 44.0,
+    "total": 2,
+    "per_capita": 0.187
+  },
+  {
+    "ioc": "LAT",
+    "name": "Latvia",
+    "continent": "Europe",
+    "avg_rank": 61.0,
+    "total": 2,
+    "per_capita": 1.053
+  },
+  {
+    "ioc": "NOR",
+    "name": "Norway",
+    "continent": "Europe",
+    "avg_rank": 74.0,
+    "total": 2,
+    "per_capita": 0.37
+  },
+  {
+    "ioc": "POR",
+    "name": "Portugal",
+    "continent": "Europe",
+    "avg_rank": 98.5,
+    "total": 2,
+    "per_capita": 0.194
+  },
+  {
+    "ioc": "SLO",
+    "name": "Slovenia",
+    "continent": "Europe",
+    "avg_rank": 101.0,
+    "total": 2,
+    "per_capita": 0.952
+  },
+  {
+    "ioc": "THA",
+    "name": "Thailand",
+    "continent": "Asia",
+    "avg_rank": 164.0,
+    "total": 2,
+    "per_capita": 0.028
+  },
+  {
+    "ioc": "UZB",
+    "name": "Uzbekistan",
+    "continent": "Asia",
+    "avg_rank": 121.5,
+    "total": 2,
+    "per_capita": 0.057
+  },
+  {
+    "ioc": "BIH",
+    "name": "Bosnia",
+    "continent": "Europe",
+    "avg_rank": 66.0,
+    "total": 1,
+    "per_capita": 0.312
+  },
+  {
+    "ioc": "BUL",
+    "name": "Bulgaria",
+    "continent": "Europe",
+    "avg_rank": 45.0,
+    "total": 1,
+    "per_capita": 0.154
+  },
+  {
+    "ioc": "DEN",
+    "name": "Denmark",
+    "continent": "Europe",
+    "avg_rank": 14.0,
+    "total": 1,
+    "per_capita": 0.169
+  },
+  {
+    "ioc": "INA",
+    "name": "Indonesia",
+    "continent": "Asia",
+    "avg_rank": 59.0,
+    "total": 1,
+    "per_capita": 0.004
+  },
+  {
+    "ioc": "MEX",
+    "name": "Mexico",
+    "continent": "North America",
+    "avg_rank": 80.0,
+    "total": 1,
+    "per_capita": 0.008
+  },
+  {
+    "ioc": "NZL",
+    "name": "New Zealand",
+    "continent": "Oceania",
+    "avg_rank": 86.0,
+    "total": 1,
+    "per_capita": 0.2
+  },
+  {
+    "ioc": "PHI",
+    "name": "Philippines",
+    "continent": "Asia",
+    "avg_rank": 49.0,
+    "total": 1,
+    "per_capita": 0.009
+  },
+  {
+    "ioc": "SVK",
+    "name": "Slovakia",
+    "continent": "Europe",
+    "avg_rank": 73.0,
+    "total": 1,
+    "per_capita": 0.182
+  },
+  {
+    "ioc": "SWE",
+    "name": "Sweden",
+    "continent": "Europe",
+    "avg_rank": 175.0,
+    "total": 1,
+    "per_capita": 0.095
+  },
+  {
+    "ioc": "TUR",
+    "name": "Turkey",
+    "continent": "Europe",
+    "avg_rank": 112.0,
+    "total": 1,
+    "per_capita": 0.012
+  }
+]

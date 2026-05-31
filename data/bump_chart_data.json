@@ -1,0 +1,983 @@
+[
+  {
+    "year": 2016,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 1,
+    "defined": true,
+    "segment": "Novak Djokovic_1"
+  },
+  {
+    "year": 2017,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 2,
+    "defined": true,
+    "segment": "Novak Djokovic_1"
+  },
+  {
+    "year": 2019,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 1,
+    "defined": true,
+    "segment": "Novak Djokovic_2"
+  },
+  {
+    "year": 2020,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 2,
+    "defined": true,
+    "segment": "Novak Djokovic_2"
+  },
+  {
+    "year": 2021,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 1,
+    "defined": true,
+    "segment": "Novak Djokovic_2"
+  },
+  {
+    "year": 2023,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 1,
+    "defined": true,
+    "segment": "Novak Djokovic_3"
+  },
+  {
+    "year": 2024,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 1,
+    "defined": true,
+    "segment": "Novak Djokovic_3"
+  },
+  {
+    "year": 2026,
+    "player": "Novak Djokovic",
+    "gender": "Men",
+    "ioc": "SRB",
+    "seed": 4,
+    "defined": true,
+    "segment": "Novak Djokovic_4"
+  },
+  {
+    "year": 2016,
+    "player": "Andy Murray",
+    "gender": "Men",
+    "ioc": "GBR",
+    "seed": 2,
+    "defined": true,
+    "segment": "Andy Murray_1"
+  },
+  {
+    "year": 2017,
+    "player": "Andy Murray",
+    "gender": "Men",
+    "ioc": "GBR",
+    "seed": 1,
+    "defined": true,
+    "segment": "Andy Murray_1"
+  },
+  {
+    "year": 2016,
+    "player": "Roger Federer",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 3,
+    "defined": true,
+    "segment": "Roger Federer_1"
+  },
+  {
+    "year": 2018,
+    "player": "Roger Federer",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 1,
+    "defined": true,
+    "segment": "Roger Federer_2"
+  },
+  {
+    "year": 2019,
+    "player": "Roger Federer",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 3,
+    "defined": true,
+    "segment": "Roger Federer_2"
+  },
+  {
+    "year": 2020,
+    "player": "Roger Federer",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 3,
+    "defined": true,
+    "segment": "Roger Federer_2"
+  },
+  {
+    "year": 2016,
+    "player": "Stan Wawrinka",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 4,
+    "defined": true,
+    "segment": "Stan Wawrinka_1"
+  },
+  {
+    "year": 2017,
+    "player": "Stan Wawrinka",
+    "gender": "Men",
+    "ioc": "SUI",
+    "seed": 3,
+    "defined": true,
+    "segment": "Stan Wawrinka_1"
+  },
+  {
+    "year": 2016,
+    "player": "Kei Nishikori",
+    "gender": "Men",
+    "ioc": "JPN",
+    "seed": 5,
+    "defined": true,
+    "segment": "Kei Nishikori_1"
+  },
+  {
+    "year": 2017,
+    "player": "Kei Nishikori",
+    "gender": "Men",
+    "ioc": "JPN",
+    "seed": 5,
+    "defined": true,
+    "segment": "Kei Nishikori_1"
+  },
+  {
+    "year": 2019,
+    "player": "Kei Nishikori",
+    "gender": "Men",
+    "ioc": "JPN",
+    "seed": 5,
+    "defined": true,
+    "segment": "Kei Nishikori_2"
+  },
+  {
+    "year": 2017,
+    "player": "Milos Raonic",
+    "gender": "Men",
+    "ioc": "CAN",
+    "seed": 4,
+    "defined": true,
+    "segment": "Milos Raonic_1"
+  },
+  {
+    "year": 2018,
+    "player": "Rafael Nadal",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 2,
+    "defined": true,
+    "segment": "Rafael Nadal_1"
+  },
+  {
+    "year": 2019,
+    "player": "Rafael Nadal",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 2,
+    "defined": true,
+    "segment": "Rafael Nadal_1"
+  },
+  {
+    "year": 2020,
+    "player": "Rafael Nadal",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 1,
+    "defined": true,
+    "segment": "Rafael Nadal_1"
+  },
+  {
+    "year": 2021,
+    "player": "Rafael Nadal",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 2,
+    "defined": true,
+    "segment": "Rafael Nadal_1"
+  },
+  {
+    "year": 2022,
+    "player": "Rafael Nadal",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 2,
+    "defined": true,
+    "segment": "Rafael Nadal_1"
+  },
+  {
+    "year": 2018,
+    "player": "Grigor Dimitrov",
+    "gender": "Men",
+    "ioc": "BUL",
+    "seed": 3,
+    "defined": true,
+    "segment": "Grigor Dimitrov_1"
+  },
+  {
+    "year": 2018,
+    "player": "Alexander Zverev",
+    "gender": "Men",
+    "ioc": "GER",
+    "seed": 4,
+    "defined": true,
+    "segment": "Alexander Zverev_1"
+  },
+  {
+    "year": 2019,
+    "player": "Alexander Zverev",
+    "gender": "Men",
+    "ioc": "GER",
+    "seed": 4,
+    "defined": true,
+    "segment": "Alexander Zverev_1"
+  },
+  {
+    "year": 2022,
+    "player": "Alexander Zverev",
+    "gender": "Men",
+    "ioc": "GER",
+    "seed": 3,
+    "defined": true,
+    "segment": "Alexander Zverev_2"
+  },
+  {
+    "year": 2025,
+    "player": "Alexander Zverev",
+    "gender": "Men",
+    "ioc": "GER",
+    "seed": 2,
+    "defined": true,
+    "segment": "Alexander Zverev_3"
+  },
+  {
+    "year": 2026,
+    "player": "Alexander Zverev",
+    "gender": "Men",
+    "ioc": "GER",
+    "seed": 3,
+    "defined": true,
+    "segment": "Alexander Zverev_3"
+  },
+  {
+    "year": 2018,
+    "player": "Marin Cilic",
+    "gender": "Men",
+    "ioc": "CRO",
+    "seed": 5,
+    "defined": true,
+    "segment": "Marin Cilic_1"
+  },
+  {
+    "year": 2020,
+    "player": "Dominic Thiem",
+    "gender": "Men",
+    "ioc": "AUT",
+    "seed": 4,
+    "defined": true,
+    "segment": "Dominic Thiem_1"
+  },
+  {
+    "year": 2021,
+    "player": "Dominic Thiem",
+    "gender": "Men",
+    "ioc": "AUT",
+    "seed": 3,
+    "defined": true,
+    "segment": "Dominic Thiem_1"
+  },
+  {
+    "year": 2020,
+    "player": "Daniil Medvedev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 5,
+    "defined": true,
+    "segment": "Daniil Medvedev_1"
+  },
+  {
+    "year": 2021,
+    "player": "Daniil Medvedev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 4,
+    "defined": true,
+    "segment": "Daniil Medvedev_1"
+  },
+  {
+    "year": 2022,
+    "player": "Daniil Medvedev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 1,
+    "defined": true,
+    "segment": "Daniil Medvedev_1"
+  },
+  {
+    "year": 2024,
+    "player": "Daniil Medvedev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 3,
+    "defined": true,
+    "segment": "Daniil Medvedev_2"
+  },
+  {
+    "year": 2025,
+    "player": "Daniil Medvedev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 5,
+    "defined": true,
+    "segment": "Daniil Medvedev_2"
+  },
+  {
+    "year": 2021,
+    "player": "Stefanos Tsitsipas",
+    "gender": "Men",
+    "ioc": "GRE",
+    "seed": 5,
+    "defined": true,
+    "segment": "Stefanos Tsitsipas_1"
+  },
+  {
+    "year": 2022,
+    "player": "Stefanos Tsitsipas",
+    "gender": "Men",
+    "ioc": "GRE",
+    "seed": 4,
+    "defined": true,
+    "segment": "Stefanos Tsitsipas_1"
+  },
+  {
+    "year": 2023,
+    "player": "Stefanos Tsitsipas",
+    "gender": "Men",
+    "ioc": "GRE",
+    "seed": 3,
+    "defined": true,
+    "segment": "Stefanos Tsitsipas_1"
+  },
+  {
+    "year": 2022,
+    "player": "Andrey Rublev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 5,
+    "defined": true,
+    "segment": "Andrey Rublev_1"
+  },
+  {
+    "year": 2023,
+    "player": "Andrey Rublev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 5,
+    "defined": true,
+    "segment": "Andrey Rublev_1"
+  },
+  {
+    "year": 2024,
+    "player": "Andrey Rublev",
+    "gender": "Men",
+    "ioc": "RUS",
+    "seed": 5,
+    "defined": true,
+    "segment": "Andrey Rublev_1"
+  },
+  {
+    "year": 2023,
+    "player": "Casper Ruud",
+    "gender": "Men",
+    "ioc": "NOR",
+    "seed": 2,
+    "defined": true,
+    "segment": "Casper Ruud_1"
+  },
+  {
+    "year": 2023,
+    "player": "Carlos Alcaraz",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 4,
+    "defined": true,
+    "segment": "Carlos Alcaraz_1"
+  },
+  {
+    "year": 2024,
+    "player": "Carlos Alcaraz",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 4,
+    "defined": true,
+    "segment": "Carlos Alcaraz_1"
+  },
+  {
+    "year": 2025,
+    "player": "Carlos Alcaraz",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 3,
+    "defined": true,
+    "segment": "Carlos Alcaraz_1"
+  },
+  {
+    "year": 2026,
+    "player": "Carlos Alcaraz",
+    "gender": "Men",
+    "ioc": "ESP",
+    "seed": 1,
+    "defined": true,
+    "segment": "Carlos Alcaraz_1"
+  },
+  {
+    "year": 2024,
+    "player": "Jannik Sinner",
+    "gender": "Men",
+    "ioc": "ITA",
+    "seed": 2,
+    "defined": true,
+    "segment": "Jannik Sinner_1"
+  },
+  {
+    "year": 2025,
+    "player": "Jannik Sinner",
+    "gender": "Men",
+    "ioc": "ITA",
+    "seed": 1,
+    "defined": true,
+    "segment": "Jannik Sinner_1"
+  },
+  {
+    "year": 2026,
+    "player": "Jannik Sinner",
+    "gender": "Men",
+    "ioc": "ITA",
+    "seed": 2,
+    "defined": true,
+    "segment": "Jannik Sinner_1"
+  },
+  {
+    "year": 2025,
+    "player": "Taylor Fritz",
+    "gender": "Men",
+    "ioc": "USA",
+    "seed": 4,
+    "defined": true,
+    "segment": "Taylor Fritz_1"
+  },
+  {
+    "year": 2026,
+    "player": "Lorenzo Musetti",
+    "gender": "Men",
+    "ioc": "ITA",
+    "seed": 5,
+    "defined": true,
+    "segment": "Lorenzo Musetti_1"
+  },
+  {
+    "year": 2016,
+    "player": "Serena Williams",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 1,
+    "defined": true,
+    "segment": "Serena Williams_1"
+  },
+  {
+    "year": 2017,
+    "player": "Serena Williams",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 2,
+    "defined": true,
+    "segment": "Serena Williams_1"
+  },
+  {
+    "year": 2016,
+    "player": "Maria Sharapova",
+    "gender": "Women",
+    "ioc": "RUS",
+    "seed": 2,
+    "defined": true,
+    "segment": "Maria Sharapova_1"
+  },
+  {
+    "year": 2016,
+    "player": "Garbine Muguruza",
+    "gender": "Women",
+    "ioc": "ESP",
+    "seed": 3,
+    "defined": true,
+    "segment": "Garbine Muguruza_1"
+  },
+  {
+    "year": 2018,
+    "player": "Garbine Muguruza",
+    "gender": "Women",
+    "ioc": "ESP",
+    "seed": 3,
+    "defined": true,
+    "segment": "Garbine Muguruza_2"
+  },
+  {
+    "year": 2022,
+    "player": "Garbine Muguruza",
+    "gender": "Women",
+    "ioc": "ESP",
+    "seed": 3,
+    "defined": true,
+    "segment": "Garbine Muguruza_3"
+  },
+  {
+    "year": 2016,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 4,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2017,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 3,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2018,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 1,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2019,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 1,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2020,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 2,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2021,
+    "player": "Simona Halep",
+    "gender": "Women",
+    "ioc": "ROU",
+    "seed": 2,
+    "defined": true,
+    "segment": "Simona Halep_1"
+  },
+  {
+    "year": 2017,
+    "player": "Angelique Kerber",
+    "gender": "Women",
+    "ioc": "GER",
+    "seed": 1,
+    "defined": true,
+    "segment": "Angelique Kerber_1"
+  },
+  {
+    "year": 2019,
+    "player": "Angelique Kerber",
+    "gender": "Women",
+    "ioc": "GER",
+    "seed": 2,
+    "defined": true,
+    "segment": "Angelique Kerber_2"
+  },
+  {
+    "year": 2017,
+    "player": "Agnieszka Radwanska",
+    "gender": "Women",
+    "ioc": "POL",
+    "seed": 4,
+    "defined": true,
+    "segment": "Agnieszka Radwanska_1"
+  },
+  {
+    "year": 2017,
+    "player": "Caroline Wozniacki",
+    "gender": "Women",
+    "ioc": "DEN",
+    "seed": 5,
+    "defined": true,
+    "segment": "Caroline Wozniacki_1"
+  },
+  {
+    "year": 2018,
+    "player": "Caroline Wozniacki",
+    "gender": "Women",
+    "ioc": "DEN",
+    "seed": 2,
+    "defined": true,
+    "segment": "Caroline Wozniacki_1"
+  },
+  {
+    "year": 2019,
+    "player": "Caroline Wozniacki",
+    "gender": "Women",
+    "ioc": "DEN",
+    "seed": 3,
+    "defined": true,
+    "segment": "Caroline Wozniacki_1"
+  },
+  {
+    "year": 2018,
+    "player": "Elina Svitolina",
+    "gender": "Women",
+    "ioc": "UKR",
+    "seed": 4,
+    "defined": true,
+    "segment": "Elina Svitolina_1"
+  },
+  {
+    "year": 2020,
+    "player": "Elina Svitolina",
+    "gender": "Women",
+    "ioc": "UKR",
+    "seed": 5,
+    "defined": true,
+    "segment": "Elina Svitolina_2"
+  },
+  {
+    "year": 2021,
+    "player": "Elina Svitolina",
+    "gender": "Women",
+    "ioc": "UKR",
+    "seed": 5,
+    "defined": true,
+    "segment": "Elina Svitolina_2"
+  },
+  {
+    "year": 2018,
+    "player": "CoCo Vandeweghe",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 5,
+    "defined": true,
+    "segment": "CoCo Vandeweghe_1"
+  },
+  {
+    "year": 2019,
+    "player": "Naomi Osaka",
+    "gender": "Women",
+    "ioc": "JPN",
+    "seed": 4,
+    "defined": true,
+    "segment": "Naomi Osaka_1"
+  },
+  {
+    "year": 2020,
+    "player": "Naomi Osaka",
+    "gender": "Women",
+    "ioc": "JPN",
+    "seed": 3,
+    "defined": true,
+    "segment": "Naomi Osaka_1"
+  },
+  {
+    "year": 2021,
+    "player": "Naomi Osaka",
+    "gender": "Women",
+    "ioc": "JPN",
+    "seed": 3,
+    "defined": true,
+    "segment": "Naomi Osaka_1"
+  },
+  {
+    "year": 2019,
+    "player": "Sloane Stephens",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 5,
+    "defined": true,
+    "segment": "Sloane Stephens_1"
+  },
+  {
+    "year": 2020,
+    "player": "Ashleigh Barty",
+    "gender": "Women",
+    "ioc": "AUS",
+    "seed": 1,
+    "defined": true,
+    "segment": "Ashleigh Barty_1"
+  },
+  {
+    "year": 2021,
+    "player": "Ashleigh Barty",
+    "gender": "Women",
+    "ioc": "AUS",
+    "seed": 1,
+    "defined": true,
+    "segment": "Ashleigh Barty_1"
+  },
+  {
+    "year": 2022,
+    "player": "Ashleigh Barty",
+    "gender": "Women",
+    "ioc": "AUS",
+    "seed": 1,
+    "defined": true,
+    "segment": "Ashleigh Barty_1"
+  },
+  {
+    "year": 2020,
+    "player": "Sofia Kenin",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 4,
+    "defined": true,
+    "segment": "Sofia Kenin_1"
+  },
+  {
+    "year": 2021,
+    "player": "Sofia Kenin",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 4,
+    "defined": true,
+    "segment": "Sofia Kenin_1"
+  },
+  {
+    "year": 2022,
+    "player": "Aryna Sabalenka",
+    "gender": "Women",
+    "ioc": "BLR",
+    "seed": 2,
+    "defined": true,
+    "segment": "Aryna Sabalenka_1"
+  },
+  {
+    "year": 2023,
+    "player": "Aryna Sabalenka",
+    "gender": "Women",
+    "ioc": "BLR",
+    "seed": 5,
+    "defined": true,
+    "segment": "Aryna Sabalenka_1"
+  },
+  {
+    "year": 2024,
+    "player": "Aryna Sabalenka",
+    "gender": "Women",
+    "ioc": "BLR",
+    "seed": 2,
+    "defined": true,
+    "segment": "Aryna Sabalenka_1"
+  },
+  {
+    "year": 2025,
+    "player": "Aryna Sabalenka",
+    "gender": "Women",
+    "ioc": "BLR",
+    "seed": 1,
+    "defined": true,
+    "segment": "Aryna Sabalenka_1"
+  },
+  {
+    "year": 2026,
+    "player": "Aryna Sabalenka",
+    "gender": "Women",
+    "ioc": "BLR",
+    "seed": 1,
+    "defined": true,
+    "segment": "Aryna Sabalenka_1"
+  },
+  {
+    "year": 2022,
+    "player": "Barbora Krejcikova",
+    "gender": "Women",
+    "ioc": "CZE",
+    "seed": 4,
+    "defined": true,
+    "segment": "Barbora Krejcikova_1"
+  },
+  {
+    "year": 2022,
+    "player": "Maria Sakkari",
+    "gender": "Women",
+    "ioc": "GRE",
+    "seed": 5,
+    "defined": true,
+    "segment": "Maria Sakkari_1"
+  },
+  {
+    "year": 2023,
+    "player": "Iga Swiatek",
+    "gender": "Women",
+    "ioc": "POL",
+    "seed": 1,
+    "defined": true,
+    "segment": "Iga Swiatek_1"
+  },
+  {
+    "year": 2024,
+    "player": "Iga Swiatek",
+    "gender": "Women",
+    "ioc": "POL",
+    "seed": 1,
+    "defined": true,
+    "segment": "Iga Swiatek_1"
+  },
+  {
+    "year": 2025,
+    "player": "Iga Swiatek",
+    "gender": "Women",
+    "ioc": "POL",
+    "seed": 2,
+    "defined": true,
+    "segment": "Iga Swiatek_1"
+  },
+  {
+    "year": 2026,
+    "player": "Iga Swiatek",
+    "gender": "Women",
+    "ioc": "POL",
+    "seed": 2,
+    "defined": true,
+    "segment": "Iga Swiatek_1"
+  },
+  {
+    "year": 2023,
+    "player": "Anett Kontaveit",
+    "gender": "Women",
+    "ioc": "EST",
+    "seed": 2,
+    "defined": true,
+    "segment": "Anett Kontaveit_1"
+  },
+  {
+    "year": 2023,
+    "player": "Caroline Garcia",
+    "gender": "Women",
+    "ioc": "FRA",
+    "seed": 3,
+    "defined": true,
+    "segment": "Caroline Garcia_1"
+  },
+  {
+    "year": 2023,
+    "player": "Coco Gauff",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 4,
+    "defined": true,
+    "segment": "Coco Gauff_1"
+  },
+  {
+    "year": 2024,
+    "player": "Coco Gauff",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 3,
+    "defined": true,
+    "segment": "Coco Gauff_1"
+  },
+  {
+    "year": 2025,
+    "player": "Coco Gauff",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 3,
+    "defined": true,
+    "segment": "Coco Gauff_1"
+  },
+  {
+    "year": 2026,
+    "player": "Coco Gauff",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 3,
+    "defined": true,
+    "segment": "Coco Gauff_1"
+  },
+  {
+    "year": 2024,
+    "player": "Elena Rybakina",
+    "gender": "Women",
+    "ioc": "KAZ",
+    "seed": 4,
+    "defined": true,
+    "segment": "Elena Rybakina_1"
+  },
+  {
+    "year": 2025,
+    "player": "Elena Rybakina",
+    "gender": "Women",
+    "ioc": "KAZ",
+    "seed": 4,
+    "defined": true,
+    "segment": "Elena Rybakina_1"
+  },
+  {
+    "year": 2026,
+    "player": "Elena Rybakina",
+    "gender": "Women",
+    "ioc": "KAZ",
+    "seed": 5,
+    "defined": true,
+    "segment": "Elena Rybakina_1"
+  },
+  {
+    "year": 2024,
+    "player": "Jessica Pegula",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 5,
+    "defined": true,
+    "segment": "Jessica Pegula_1"
+  },
+  {
+    "year": 2025,
+    "player": "Jessica Pegula",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 5,
+    "defined": true,
+    "segment": "Jessica Pegula_1"
+  },
+  {
+    "year": 2026,
+    "player": "Amanda Anisimova",
+    "gender": "Women",
+    "ioc": "USA",
+    "seed": 4,
+    "defined": true,
+    "segment": "Amanda Anisimova_1"
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 440,
+  "background": "#000C3C",
+  "title": {
+    "text": "Did the Seeds Deliver?",
+    "subtitle": "AO 2026 \u00b7 Circle = Men \u00b7 Square = Women \u00b7 Colour = performance vs expected round \u00b7 Use dropdown to filter",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {"url": "data/seed_vs_round_data.json"},
+  "params": [
+    {
+      "name": "gender_sel",
+      "bind": {
+        "input": "select",
+        "options": [null, "Men", "Women"],
+        "labels": ["Both draws", "Men's draw", "Women's draw"],
+        "name": "Draw: "
+      }
+    }
+  ],
+  "transform": [
+    {"filter": "gender_sel == null || datum.gender == gender_sel"}
+  ],
+  "layer": [
+    {
+      "params": [
+        {
+          "name": "perf_hl",
+          "select": {"type": "point", "fields": ["performance"]},
+          "bind": "legend"
+        }
+      ],
+      "mark": {"type": "point", "filled": true, "size": 120, "strokeWidth": 1},
+      "encoding": {
+        "x": {
+          "field": "seed",
+          "type": "quantitative",
+          "scale": {"domain": [1, 32]},
+          "axis": {
+            "title": "Seeding",
+            "titleColor": "#0091D2",
+            "labelColor": "#0091D2",
+            "gridColor": "#1E2B86",
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86",
+            "tickMinStep": 1,
+            "labelFontSize": 11,
+            "titleFontSize": 12
+          }
+        },
+        "y": {
+          "field": "last_round_num",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "title": "Round reached",
+            "titleColor": "#0091D2",
+            "labelColor": "#0091D2",
+            "gridColor": "#1E2B86",
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86",
+            "labelFontSize": 11,
+            "titleFontSize": 12,
+            "labelExpr": "{'1':'R1','2':'R2','3':'R3','4':'R4','5':'QF','6':'SF','7':'Final','8':'Winner'}[datum.value]"
+          }
+        },
+        "color": {
+          "field": "performance",
+          "type": "nominal",
+          "title": "Performance",
+          "scale": {
+            "domain": ["Overperformed", "Met expectations", "Underperformed"],
+            "range": ["#E1FF00", "#0091D2", "#FF4444"]
+          },
+          "legend": {
+            "orient": "top-right",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "fillColor": "#000C3C",
+            "padding": 8,
+            "cornerRadius": 4
+          }
+        },
+        "stroke": {
+          "field": "performance",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Overperformed", "Met expectations", "Underperformed"],
+            "range": ["#E1FF00", "#0091D2", "#FF4444"]
+          },
+          "legend": null
+        },
+        "shape": {
+          "field": "gender",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Men", "Women"],
+            "range": ["circle", "square"]
+          },
+          "legend": {
+            "orient": "top-left",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "title": "Draw",
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "fillColor": "#000C3C",
+            "padding": 8,
+            "cornerRadius": 4
+          }
+        },
+        "opacity": {
+          "condition": {"param": "perf_hl", "value": 0.9},
+          "value": 0.1
+        },
+        "tooltip": [
+          {"field": "name", "type": "nominal", "title": "Player"},
+          {"field": "gender", "type": "nominal", "title": "Draw"},
+          {"field": "ioc", "type": "nominal", "title": "Country"},
+          {"field": "seed", "type": "quantitative", "title": "Seed"},
+          {"field": "rank", "type": "quantitative", "title": "World ranking"},
+          {"field": "last_round", "type": "nominal", "title": "Exited"},
+          {"field": "performance", "type": "nominal", "title": "Performance"}
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 8,
+        "fontSize": 9,
+        "fontStyle": "italic",
+        "color": "#ffffff"
+      },
+      "transform": [
+        {"filter": "datum.last_round == 'Winner'"}
+      ],
+      "encoding": {
+        "x": {"field": "seed", "type": "quantitative", "scale": {"domain": [1, 32]}},
+        "y": {"field": "last_round_num", "type": "ordinal", "sort": "ascending"},
+        "text": {"field": "name", "type": "nominal"},
+        "opacity": {
+          "condition": {"param": "perf_hl", "value": 0.9},
+          "value": 0.1
+        }
+      }
+    },
+    {
+      "data": { "values": [{ "seed": 5,  "last_round_num": 8, "label": "Rybakina — won as 5th seed"  }] },
+      "transform": [{ "filter": "gender_sel == null" }],
+      "mark": { "type": "text", "baseline": "top", "align": "left", "dx": 10, "dy": -20, "fontSize": 9, "color": "#E1FF00", "fontStyle": "italic" },
+      "encoding": {
+        "x":    { "field": "seed",          "type": "quantitative", "scale": {"domain": [1, 32]} },
+        "y":    { "field": "last_round_num", "type": "ordinal",      "sort": "ascending" },
+        "text": { "field": "label",          "type": "nominal" }
+      }
+    },
+    {
+      "data": { "values": [{ "seed": 12, "last_round_num": 6, "label": "Svitolina — SF as 12th seed" }] },
+      "transform": [{ "filter": "gender_sel == null" }],
+      "mark": { "type": "text", "baseline": "top", "align": "left", "dx": 10, "dy": -20, "fontSize": 9, "color": "#E1FF00", "fontStyle": "italic" },
+      "encoding": {
+        "x":    { "field": "seed",          "type": "quantitative", "scale": {"domain": [1, 32]} },
+        "y":    { "field": "last_round_num", "type": "ordinal",      "sort": "ascending" },
+        "text": { "field": "label",          "type": "nominal" }
+      }
+    },
+    {
+      "data": { "values": [{ "seed": 25, "last_round_num": 5, "label": "Tien — QF as 25th seed"  }] },
+      "transform": [{ "filter": "gender_sel == null" }],
+      "mark": { "type": "text", "baseline": "top", "align": "center", "dx": 0, "dy": -35, "fontSize": 9, "color": "#E1FF00", "fontStyle": "italic" },
+      "encoding": {
+        "x":    { "field": "seed",          "type": "quantitative", "scale": {"domain": [1, 32]} },
+        "y":    { "field": "last_round_num", "type": "ordinal",      "sort": "ascending" },
+        "text": { "field": "label",          "type": "nominal" }
+      }
+    },
+    {
+      "data": { "values": [{ "seed": 29, "last_round_num": 5, "label": "Jovic — QF as 29th seed" }] },
+      "transform": [{ "filter": "gender_sel == null" }],
+      "mark": { "type": "text", "baseline": "top", "align": "right", "dx": 0, "dy": 20, "fontSize": 9, "color": "#E1FF00", "fontStyle": "italic" },
+      "encoding": {
+        "x":    { "field": "seed",          "type": "quantitative", "scale": {"domain": [1, 32]} },
+        "y":    { "field": "last_round_num", "type": "ordinal",      "sort": "ascending" },
+        "text": { "field": "label",          "type": "nominal" }
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "background": "#000C3C",
+    "axis": {"gridColor": "#1E2B86", "domainColor": "#1E2B86"}
+  }
+}

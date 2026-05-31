@@ -1,0 +1,202 @@
+[
+  {
+    "ioc": "USA",
+    "country": "USA",
+    "id": 840,
+    "lon": -95.7,
+    "lat": 37.1,
+    "men": 13,
+    "women": 19,
+    "total": 32
+  },
+  {
+    "ioc": "AUS",
+    "country": "Australia",
+    "id": 36,
+    "lon": 133.8,
+    "lat": -25.7,
+    "men": 6,
+    "women": 11,
+    "total": 17
+  },
+  {
+    "ioc": "SUI",
+    "country": "Switzerland",
+    "id": 756,
+    "lon": 8.2,
+    "lat": 46.8,
+    "men": 7,
+    "women": 3,
+    "total": 10
+  },
+  {
+    "ioc": "SRB",
+    "country": "Serbia",
+    "id": 688,
+    "lon": 21.0,
+    "lat": 44.0,
+    "men": 10,
+    "women": 0,
+    "total": 10
+  },
+  {
+    "ioc": "GER",
+    "country": "Germany",
+    "id": 276,
+    "lon": 10.5,
+    "lat": 51.2,
+    "men": 2,
+    "women": 5,
+    "total": 7
+  },
+  {
+    "ioc": "SWE",
+    "country": "Sweden",
+    "id": 752,
+    "lon": 18.6,
+    "lat": 59.3,
+    "men": 6,
+    "women": 0,
+    "total": 6
+  },
+  {
+    "ioc": "CZE",
+    "country": "Czech Republic",
+    "id": 203,
+    "lon": 15.5,
+    "lat": 49.8,
+    "men": 3,
+    "women": 2,
+    "total": 5
+  },
+  {
+    "ioc": "BLR",
+    "country": "Belarus",
+    "id": 112,
+    "lon": 27.9,
+    "lat": 53.7,
+    "men": 0,
+    "women": 5,
+    "total": 5
+  },
+  {
+    "ioc": "RUS",
+    "country": "Russia",
+    "id": 643,
+    "lon": 37.6,
+    "lat": 55.8,
+    "men": 2,
+    "women": 1,
+    "total": 3
+  },
+  {
+    "ioc": "ESP",
+    "country": "Spain",
+    "id": 724,
+    "lon": -3.7,
+    "lat": 40.4,
+    "men": 3,
+    "women": 0,
+    "total": 3
+  },
+  {
+    "ioc": "YUG",
+    "country": "Yugoslavia",
+    "id": 891,
+    "lon": 21.0,
+    "lat": 44.0,
+    "men": 0,
+    "women": 3,
+    "total": 3
+  },
+  {
+    "ioc": "ARG",
+    "country": "Argentina",
+    "id": 32,
+    "lon": -65.2,
+    "lat": -34.6,
+    "men": 2,
+    "women": 0,
+    "total": 2
+  },
+  {
+    "ioc": "RSA",
+    "country": "South Africa",
+    "id": 710,
+    "lon": 25.1,
+    "lat": -29.0,
+    "men": 2,
+    "women": 0,
+    "total": 2
+  },
+  {
+    "ioc": "ITA",
+    "country": "Italy",
+    "id": 380,
+    "lon": 12.5,
+    "lat": 41.9,
+    "men": 2,
+    "women": 0,
+    "total": 2
+  },
+  {
+    "ioc": "FRA",
+    "country": "France",
+    "id": 250,
+    "lon": 2.3,
+    "lat": 46.2,
+    "men": 0,
+    "women": 2,
+    "total": 2
+  },
+  {
+    "ioc": "BEL",
+    "country": "Belgium",
+    "id": 56,
+    "lon": 4.5,
+    "lat": 50.5,
+    "men": 0,
+    "women": 2,
+    "total": 2
+  },
+  {
+    "ioc": "JPN",
+    "country": "Japan",
+    "id": 392,
+    "lon": 138.3,
+    "lat": 36.2,
+    "men": 0,
+    "women": 2,
+    "total": 2
+  },
+  {
+    "ioc": "GBR",
+    "country": "Great Britain",
+    "id": 826,
+    "lon": -3.4,
+    "lat": 55.4,
+    "men": 0,
+    "women": 1,
+    "total": 1
+  },
+  {
+    "ioc": "CHN",
+    "country": "China",
+    "id": 156,
+    "lon": 104.2,
+    "lat": 35.9,
+    "men": 0,
+    "women": 1,
+    "total": 1
+  },
+  {
+    "ioc": "DEN",
+    "country": "Denmark",
+    "id": 208,
+    "lon": 10.0,
+    "lat": 56.0,
+    "men": 0,
+    "women": 1,
+    "total": 1
+  }
+]

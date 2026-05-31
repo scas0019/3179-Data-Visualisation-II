@@ -1,0 +1,188 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 480,
+  "background": "#0a1628",
+  "title": {
+    "text": "Who Fills the 2026 Draw?",
+    "subtitle": "Each bubble = one country · X = players per million people · Y = average world ranking · Size = total players",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {
+    "url": "data/bubble_2026_data.json"
+  },
+  "layer": [
+
+    {
+      "mark": {
+        "type": "circle",
+        "stroke": "#E1FF00",
+        "strokeWidth": 1.2,
+        "opacity": 0.85
+      },
+      "encoding": {
+        "x": {
+          "field": "per_capita",
+          "type": "quantitative",
+          "scale": { "type": "sqrt", "zero": true },
+          "axis": {
+            "title": "Players per million people",
+            "titleColor": "#0091D2",
+            "labelColor": "#0091D2",
+            "gridColor": "#1E2B86",
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86",
+            "labelFontSize": 11,
+            "titleFontSize": 12
+          }
+        },
+        "y": {
+          "field": "avg_rank",
+          "type": "quantitative",
+          "scale": { "zero": false },
+          "axis": {
+            "title": "Average world ranking (lower = stronger)",
+            "titleColor": "#0091D2",
+            "labelColor": "#0091D2",
+            "gridColor": "#1E2B86",
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86",
+            "labelFontSize": 11,
+            "titleFontSize": 12
+          }
+        },
+        "size": {
+          "field": "total",
+          "type": "quantitative",
+          "title": "Total players",
+          "scale": { "range": [50, 3000] },
+          "legend": {
+            "orient": "right",
+            "offset": 12,
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 10,
+            "labelFontSize": 9,
+            "fillColor": "#0a1628",
+            "strokeColor": "#E1FF00",
+            "symbolStrokeColor": "#E1FF00",
+            "symbolFillColor": "transparent",
+            "padding": 6,
+            "cornerRadius": 4
+          }
+        },
+        "color": {
+          "field": "continent",
+          "type": "nominal",
+          "title": "Region",
+          "scale": {
+            "domain": ["Europe", "North America", "Asia", "South America", "Oceania", "Africa"],
+            "range": ["#E1FF00", "#FF6B35", "#00E1FF", "#FF3D71", "#00C896", "#FFD700"]
+          },
+          "legend": {
+            "orient": "right",
+            "offset": 12,
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 11,
+            "labelFontSize": 10,
+            "fillColor": "#0a1628",
+            "strokeColor": "#E1FF00",
+            "padding": 8,
+            "cornerRadius": 4
+          }
+        },
+        "opacity": {
+          "condition": { "param": "continent_hl", "value": 0.85 },
+          "value": 0.1
+        },
+        "tooltip": [
+          { "field": "name", "type": "nominal", "title": "Country" },
+          { "field": "continent", "type": "nominal", "title": "Region" },
+          { "field": "total", "type": "quantitative", "title": "Players in draw" },
+          { "field": "avg_rank", "type": "quantitative", "title": "Avg. ranking", "format": ".0f" },
+          { "field": "per_capita", "type": "quantitative", "title": "Per million", "format": ".2f" }
+        ]
+      },
+      "params": [
+        {
+          "name": "continent_hl",
+          "select": { "type": "point", "fields": ["continent"] },
+          "bind": "legend"
+        }
+      ]
+    },
+
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "fontSize": 10,
+        "fontWeight": "bold",
+        "color": "#ffffff"
+      },
+      "transform": [{ "filter": "datum.total >= 5" }],
+      "encoding": {
+        "x": { "field": "per_capita", "type": "quantitative", "scale": { "type": "sqrt" } },
+        "y": { "field": "avg_rank", "type": "quantitative" },
+        "text": { "field": "ioc", "type": "nominal" },
+        "opacity": {
+          "condition": { "param": "continent_hl", "value": 1 },
+          "value": 0.1
+        }
+      }
+    },
+
+    {
+      "data": {
+        "values": [
+          { "x1": 1.481, "y1": 126.7, "x2": 1.05,  "y2": 175,  "label": "Czech Republic punches above its weight —\n1.48 players per million, most of any nation" },
+          { "x1": 0.09,  "y1": 39.1,  "x2": 0.28,  "y2": 22,   "label": "Russia: a strong avg. ranking (39)\nbut low per-capita due to huge population" },
+          { "x1": 0.006, "y1": 240.9, "x2": 0.12,  "y2": 255,  "label": "China: 1.4B people,\nonly 0.006 players per million" },
+          { "x1": 0.808, "y1": 116.0, "x2": 0.65,  "y2": 148,  "label": "Australia: host nation boost —\n0.81 per million, 21 players" },
+          { "x1": 0.714, "y1": 63.0,  "x2": 0.62,  "y2": 35,   "label": "Serbia: Djokovic effect —\nstrong ranking despite small nation" }
+        ]
+      },
+      "layer": [
+        {
+          "mark": { "type": "rule", "color": "#ffffff", "strokeWidth": 1, "strokeDash": [3, 2], "opacity": 0.6 },
+          "encoding": {
+            "x":  { "field": "x1", "type": "quantitative", "scale": { "type": "sqrt" } },
+            "y":  { "field": "y1", "type": "quantitative" },
+            "x2": { "field": "x2" },
+            "y2": { "field": "y2" }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "center",
+            "baseline": "middle",
+            "fontSize": 10,
+            "fontWeight": "normal",
+            "color": "#ffffff",
+            "lineBreak": "\n"
+          },
+          "encoding": {
+            "x": { "field": "x2", "type": "quantitative", "scale": { "type": "sqrt" } },
+            "y": { "field": "y2", "type": "quantitative" },
+            "text": { "field": "label", "type": "nominal" }
+          }
+        }
+      ]
+    }
+
+  ],
+  "config": {
+    "view": { "stroke": null },
+    "background": "#0091D2",
+    "font": "Poppins",
+    "title": { "font": "Poppins", "subtitleFont": "Poppins" }
+  }
+}

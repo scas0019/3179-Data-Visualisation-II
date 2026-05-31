@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* ============================================
+   Australian Open Data Viz — style.css
+   AO Brand Colours:
+   Navy:   #000C3C
+   Royal:  #1E2B86
+   Process Blue: #0091D2
+   Bright Blue:  #00E1FF
+   Lime Green:   #E1FF00
+   ============================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  background: #0091D2;
+  color: #ffffff;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ── Header ── */
+header {
+  background: #1E2B86;
+  padding: 3rem 2rem 2.5rem;
+  border-bottom: 2px solid #0091D2;
+  text-align: center;
+}
+
+.header-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #0091D2;
+  margin-bottom: 0.5rem;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+  text-shadow: 0 0 40px rgba(0, 225, 255, 0.3);
+}
+
+.header-sub {
+  font-size: 1rem;
+  color: #0091D2;
+  opacity: 0.9;
+}
+
+/* ── Main layout ── */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Section label ── */
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #ffffff;
+  padding-left: 0.5rem;
+  border-left: 3px solid #E1FF00;
+  margin-bottom: -0.5rem;
+}
+
+/* ── Card ── */
+.card {
+  background: #0a2260;
+  border: 1px solid #1E2B86;
+  border-radius: 12px;
+  padding: 1.75rem 2rem 2rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #1E2B86;
+  padding-bottom: 1rem;
+}
+
+.card-header h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.card-header p {
+  font-size: 0.875rem;
+  color: #7ab3d4;
+  line-height: 1.6;
+}
+
+/* ── Toggle buttons ── */
+.toggle-row {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.25rem;
+  width: fit-content;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #0091D2;
+}
+
+.toggle-row button {
+  background: none;
+  border: none;
+  padding: 8px 20px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #0091D2;
+  transition: background 0.15s, color 0.15s;
+  font-family: inherit;
+}
+
+.toggle-row button.active {
+  background: #0091D2;
+  color: #000C3C;
+  font-weight: 700;
+}
+
+.toggle-row button:hover:not(.active) {
+  background: #1E2B86;
+}
+
+/* ── Vega embed containers ── */
+.vega-embed {
+  width: 100% !important;
+}
+
+.vega-embed canvas,
+.vega-embed svg {
+  width: 100% !important;
+}
+
+#chart-timeline,
+#chart-champions,
+#chart-prize,
+#chart-bump,
+#chart-flow,
+#chart-linked,
+#chart-bubble,
+#chart-radial,
+#chart-seeds,
+#chart-upsets,
+#chart-upsets-big,
+#chart-heatmap {
+  min-height: 300px;
+  width: 100%;
+}
+
+#chart-linked {
+  min-height: 780px;
+}
+
+/* ── Note text ── */
+.note {
+  font-size: 11px;
+  color: #3a6a8a;
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 12px;
+  color: #3a6a8a;
+  border-top: 1px solid #1E2B86;
+  line-height: 1.8;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  header { padding: 2rem 1.25rem 1.5rem; }
+  header h1 { font-size: 2.2rem; }
+  main { padding: 1.5rem 1.25rem; }
+  .card { padding: 1.25rem; }
+}
+/* ── Section brief ── */
+.section-brief {
+  background: #0a1e4a;
+  border-left: 4px solid #E1FF00;
+  border-radius: 0 8px 8px 0;
+  padding: 1.5rem 2rem;
+  margin-bottom: -0.5rem;
+}
+
+.section-brief p {
+  font-size: 1rem;
+  color: #c8dff0;
+  line-height: 1.8;
+}
+
+/* ── Two-column card layout ── */
+.two-col-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 900px) {
+  .two-col-cards { grid-template-columns: 1fr; }
+}
+
+/* ── Larger font sizes ── */
+.card-header h2 {
+  font-size: 1.4rem !important;
+}
+
+.card-header p {
+  font-size: 1rem !important;
+  line-height: 1.75 !important;
+}
+
+.section-label {
+  font-size: 0.85rem !important;
+}
+
+.note {
+  font-size: 0.8rem !important;
+}
+
+footer {
+  font-size: 0.8rem !important;
+}
+
+/* ── Data sources ── */
+.data-sources {
+  background: #0a1e4a;
+  border: 1px solid #1E2B86;
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+}
+
+.data-sources h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #E1FF00;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.data-sources ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.data-sources li {
+  font-size: 0.875rem;
+  color: #7ab3d4;
+  line-height: 1.5;
+}
+
+.source-label {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.data-sources a {
+  color: #0091D2;
+  text-decoration: none;
+}
+
+.data-sources a:hover {
+  color: #00E1FF;
+  text-decoration: underline;
+}

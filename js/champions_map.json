@@ -1,0 +1,290 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 440,
+  "background": "#000C3C",
+  "title": {
+    "text": "Where Champions Are Made",
+    "subtitle": "Australian Open singles titles by country \u2014 Open Era 1969\u20132026",
+    "color": "#ffffff",
+    "subtitleColor": "#7ab3d4",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "params": [
+    {
+      "name": "draw_filter",
+      "value": "Total",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Total",
+          "Men",
+          "Women"
+        ],
+        "labels": [
+          "All titles",
+          "Men's draw",
+          "Women's draw"
+        ],
+        "name": "Show: "
+      }
+    }
+  ],
+  "projection": {
+    "type": "naturalEarth1"
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json",
+        "format": {
+          "type": "topojson",
+          "feature": "countries"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#0d2240",
+        "stroke": "#1a3a5c",
+        "strokeWidth": 0.5
+      }
+    },
+    {
+      "data": {
+        "url": "data/champion_titles_data.json"
+      },
+      "transform": [
+        {
+          "calculate": "draw_filter == 'Men' ? datum.men : draw_filter == 'Women' ? datum.women : datum.total",
+          "as": "titles_shown"
+        },
+        {
+          "filter": "datum.titles_shown > 0"
+        },
+        {
+          "filter": "datum.lon != 0 || datum.lat != 0"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "opacity": 0.85,
+        "stroke": "#00d4ff",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "titles_shown",
+          "type": "quantitative",
+          "title": "Titles",
+          "scale": {
+            "range": [
+              50,
+              1200
+            ]
+          },
+          "legend": {
+            "orient": "bottom-left",
+            "titleColor": "#7ab3d4",
+            "labelColor": "#ffffff",
+            "titleFontSize": 11,
+            "labelFontSize": 10,
+            "fillColor": "#0d2240",
+            "padding": 8,
+            "cornerRadius": 4
+          }
+        },
+        "color": {
+          "field": "titles_shown",
+          "type": "quantitative",
+          "scale": {
+            "scheme": "blues",
+            "domainMin": 0
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "men",
+            "type": "quantitative",
+            "title": "Men's titles"
+          },
+          {
+            "field": "women",
+            "type": "quantitative",
+            "title": "Women's titles"
+          },
+          {
+            "field": "total",
+            "type": "quantitative",
+            "title": "Total titles"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "data/champion_titles_data.json"
+      },
+      "transform": [
+        {
+          "calculate": "draw_filter == 'Men' ? datum.men : draw_filter == 'Women' ? datum.women : datum.total",
+          "as": "titles_shown"
+        },
+        {
+          "filter": "datum.titles_shown >= 5"
+        },
+        {
+          "filter": "datum.lon != 0 || datum.lat != 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "fontWeight": "bold",
+        "fontSize": 11,
+        "color": "#ffffff"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "titles_shown",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "lon": -95.7,
+            "lat": 37.1,
+            "ax": -60.0,
+            "ay": 20.0,
+            "text": "USA leads all-time with 32 titles"
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#E1FF00",
+        "strokeWidth": 1.5,
+        "strokeDash": [
+          4,
+          3
+        ]
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "longitude2": {
+          "field": "ax"
+        },
+        "latitude2": {
+          "field": "ay"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "lon": -60.0,
+            "lat": 20.0,
+            "text": "USA leads all-time with 32 titles",
+            "text2": "7 of the women's titles won by Serena Williams"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#E1FF00",
+            "dy": -8
+          },
+          "encoding": {
+            "longitude": {
+              "field": "lon",
+              "type": "quantitative"
+            },
+            "latitude": {
+              "field": "lat",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "text",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 9,
+            "color": "#ffffff",
+            "dy": 6
+          },
+          "encoding": {
+            "longitude": {
+              "field": "lon",
+              "type": "quantitative"
+            },
+            "latitude": {
+              "field": "lat",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "text2",
+              "type": "nominal"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#0a1628",
+    "font": "Poppins",
+    "title": {
+      "font": "Poppins",
+      "subtitleFont": "Poppins"
+    }
+  }
+}

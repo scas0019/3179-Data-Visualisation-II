@@ -1,0 +1,120 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 380,
+  "background": "#000C3C",
+  "title": {
+    "text": "The Biggest Shocks of AO 2026",
+    "subtitle": "Top 10 upsets by world ranking difference · Hover for match details",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {
+    "url": "data/biggest_upsets_data.json"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "winner_name",
+          "type": "nominal",
+          "sort": "-x",
+          "axis": {
+            "title": null,
+            "labelColor": "#ffffff",
+            "labelFontSize": 11,
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86"
+          }
+        },
+        "x": {
+          "field": "rank_diff",
+          "type": "quantitative",
+          "axis": {
+            "title": "Ranking difference (winner rank − loser rank)",
+            "titleColor": "#0091D2",
+            "labelColor": "#0091D2",
+            "gridColor": "#1E2B86",
+            "domainColor": "#1E2B86",
+            "tickColor": "#1E2B86",
+            "labelFontSize": 11,
+            "titleFontSize": 12
+          }
+        },
+        "color": {
+          "field": "gender",
+          "type": "nominal",
+          "title": "Draw",
+          "scale": {
+            "domain": ["Men", "Women"],
+            "range": ["#0091D2", "#E1FF00"]
+          },
+          "legend": {
+            "orient": "bottom-right",
+            "titleColor": "#0091D2",
+            "labelColor": "#ffffff",
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "fillColor": "#000C3C",
+            "padding": 8,
+            "cornerRadius": 4
+          }
+        },
+        "tooltip": [
+          {"field": "winner_name", "type": "nominal", "title": "Winner"},
+          {"field": "winner_rank", "type": "quantitative", "title": "Winner ranking"},
+          {"field": "loser_name", "type": "nominal", "title": "Defeated"},
+          {"field": "loser_rank", "type": "quantitative", "title": "Loser ranking"},
+          {"field": "rank_diff", "type": "quantitative", "title": "Ranking diff"},
+          {"field": "round_label", "type": "nominal", "title": "Round"},
+          {"field": "score", "type": "nominal", "title": "Score"}
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 10,
+        "color": "#7ab3d4"
+      },
+      "encoding": {
+        "y": {"field": "winner_name", "type": "nominal", "sort": "-x"},
+        "x": {"field": "rank_diff", "type": "quantitative"},
+        "text": {"field": "match_label", "type": "nominal"}
+      }
+    },
+    {
+      "data": {"values": [{"winner_name": "Maddison Inglis (R3)", "xpos": 420}]},
+      "mark": {"type": "text", "align": "left", "fontSize": 9, "fontStyle": "italic", "color": "#E1FF00", "lineBreak": "\n", "dy": 20},
+      "encoding": {
+        "y": {"field": "winner_name", "type": "nominal", "sort": "-x"},
+        "x": {"field": "xpos", "type": "quantitative"},
+        "text": {"value": "Only player to appear twice —\nInglis beat Osaka (R3) and\nSiegemund (R2) in the same draw"}
+      }
+    },
+    {
+      "data": {"values": [{"winner_name": "Nishesh Basavareddy", "xpos": 420}]},
+      "mark": {"type": "text", "align": "left", "fontSize": 9, "fontStyle": "italic", "color": "#ffffff", "lineBreak": "\n", "dy": -10},
+      "encoding": {
+        "y": {"field": "winner_name", "type": "nominal", "sort": "-x"},
+        "x": {"field": "xpos", "type": "quantitative"},
+        "text": {"value": "Pliskova's 998-place ranking gap\nis the largest upset margin in\nrecent Grand Slam history"}
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "background": "#000C3C",
+    "axis": {"gridColor": "#1E2B86", "domainColor": "#1E2B86"}
+  }
+}

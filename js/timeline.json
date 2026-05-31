@@ -1,0 +1,278 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 800,
+  "height": 340,
+  "background": "#000C3C",
+  "title": {
+    "text": "A Tournament Transformed",
+    "subtitle": "Key milestones in Australian Open history \u00b7 Hover any dot for details",
+    "color": "#ffffff",
+    "subtitleColor": "#0091D2",
+    "fontSize": 22,
+    "subtitleFontSize": 13,
+    "fontWeight": "bold",
+    "offset": 16
+  },
+  "data": {
+    "url": "data/timeline_data.json"
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1965,
+          2028
+        ]
+      },
+      "axis": {
+        "title": null,
+        "labelColor": "#0091D2",
+        "labelFontSize": 11,
+        "domainColor": "#1E2B86",
+        "tickColor": "#1E2B86",
+        "grid": false,
+        "format": "d",
+        "tickCount": 13
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#1E2B86",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "datum": 1965
+        },
+        "x2": {
+          "datum": 2028
+        },
+        "y": {
+          "value": 170
+        },
+        "y2": {
+          "value": 170
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          2,
+          2
+        ],
+        "strokeWidth": 1,
+        "opacity": 0.6
+      },
+      "encoding": {
+        "y": {
+          "field": "tick_y1",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              340
+            ]
+          },
+          "axis": null
+        },
+        "y2": {
+          "field": "tick_y2",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "category",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "History",
+              "Venue",
+              "Champion",
+              "Prize Money"
+            ],
+            "range": [
+              "#0091D2",
+              "#00E1FF",
+              "#E1FF00",
+              "#00AADD"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 130,
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "value": 170
+        },
+        "color": {
+          "field": "category",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "History",
+              "Venue",
+              "Champion",
+              "Prize Money"
+            ],
+            "range": [
+              "#0091D2",
+              "#00E1FF",
+              "#E1FF00",
+              "#00AADD"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "title": null,
+            "labelColor": "#ffffff",
+            "labelFontSize": 11,
+            "fillColor": "#000C3C",
+            "padding": 6,
+            "cornerRadius": 4
+          }
+        },
+        "stroke": {
+          "field": "category",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "History",
+              "Venue",
+              "Champion",
+              "Prize Money"
+            ],
+            "range": [
+              "#0091D2",
+              "#00E1FF",
+              "#E1FF00",
+              "#00AADD"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "category",
+            "type": "nominal",
+            "title": "Category"
+          },
+          {
+            "field": "event",
+            "type": "nominal",
+            "title": "Event"
+          },
+          {
+            "field": "detail",
+            "type": "nominal",
+            "title": "Detail"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "fontSize": 9,
+        "fontWeight": "bold",
+        "limit": 140
+      },
+      "encoding": {
+        "y": {
+          "field": "label_y",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              340
+            ]
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "event",
+          "type": "nominal"
+        },
+        "color": {
+          "field": "category",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "History",
+              "Venue",
+              "Champion",
+              "Prize Money"
+            ],
+            "range": [
+              "#0091D2",
+              "#00E1FF",
+              "#E1FF00",
+              "#00AADD"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "dy": 11,
+        "fontSize": 8,
+        "fontStyle": "italic"
+      },
+      "encoding": {
+        "y": {
+          "field": "label_y",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              340
+            ]
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "year",
+          "type": "quantitative",
+          "format": "d"
+        },
+        "color": {
+          "value": "#7ab3d4"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "background": "#000C3C",
+    "axis": {
+      "grid": false
+    }
+  }
+}
